@@ -44,30 +44,7 @@ const outcomeMap={
  'PGP':{label:'PGP · PASS given parsed evidence',calc:x=>x.V/x.E*100,n:x=>`${fmt(x.V)} / ${fmt(x.E)}`},
  'VSD':{label:'VSD · Verified success detected',calc:x=>x.V/921*100,n:x=>`${fmt(x.V)} / 921`}
 };
-const modelSpecs={
- nr:{label:'NOT_RUN on all three OS',n:861,r2:'0.32',note:'Outcome: a repository was NOT_RUN on all three OS. Adjusted odds ratios from the stars-based logistic regression; the forks-based model was also run separately.',data:[
-  ['Stars per 10×',0.98,'Popularity does not independently predict complete NR after adjustment (p = 0.87).'],
-  ['Docker/Compose files',0.90,'Container configuration is not an independent predictor (p = 0.55).'],
-  ['Age per year',1.06,'Weak adjusted association; interpretation should account for other covariates.'],
-  ['Repository size per 10×',1.39,'Larger repositories have higher modeled odds of being withheld everywhere.'],
-  ['Composer test script',1.36,'Presence of a test script is a recorded feature; adjusted association is small.'],
-  ['SQLite test database',0.07,'Strong association with lower odds of complete pre-test withholding.'],
-  ['Flagged PHP extensions',3.14,'Dependency on pcntl/posix/exif/sockets predicts elevated withholding odds.'],
-  ['Laravel 10–11 vs 12–13',2.23,'Older Laravel generations have higher odds of complete NR.'],
-  ['Laravel ≤ 9 vs 12–13',8.26,'Oldest Laravel generations show the largest adjusted odds ratio in this model.']
- ]},
- fail:{label:'FAIL in every OS that reached a verdict',n:365,r2:'0.09',note:'Outcome: failure on every OS where a verdict was recorded. This model is much less explanatory; a failure may be project-specific rather than OS-related.',data:[
-  ['Stars per 10×',1.33,'This adjusted result is not evidence that popular projects are less portable.'],
-  ['Docker/Compose files',1.00,'No clear adjusted difference in complete failure odds.'],
-  ['Age per year',0.88,'Age has a negative adjusted association in the reported model.'],
-  ['Repository size per 10×',1.64,'Larger repositories have higher modeled odds of failing after reaching tests.'],
-  ['Composer test script',0.96,'Little observed association.'],
-  ['SQLite test database',0.30,'Associated with lower odds of complete test failure.'],
-  ['Flagged PHP extensions',2.05,'Associated with higher failure odds in the fitted model.'],
-  ['Laravel 10–11 vs 12–13',1.16,'Small adjusted association in this outcome.'],
-  ['Laravel ≤ 9 vs 12–13',1.56,'Modest adjusted association, unlike the all-NR model.']
- ]}
-};
+const modelSpecs={"nr":{"label":"NOT_RUN on all three OS","n":861,"r2":"0.32","note":"Outcome: a repository was NOT_RUN on all three OS. Odds ratios and 95% Wald confidence intervals from the stars-based adjusted logistic regression (the forks-based variant is reported separately in the data).","data":[["Stars per 10×",0.9802071,"Popularity does not independently predict complete NR after adjustment (p = 0.87).",0.7646932075305082,1.2564594821094641,0.8746047476248227],["Docker/Compose files",0.8970102,"Container configuration is not an independent predictor (p = 0.55).",0.626535265647408,1.2842490254213101,0.5527648108195969],["Age per year",1.0559482,"Weak adjusted association; interpretation should account for other covariates.",0.9838494829771921,1.1333304214826911,0.13136398535878965],["Repository size per 10×",1.3924709,"Larger repositories have higher modeled odds of being withheld everywhere.",1.0914446686217496,1.7765217226467647,0.007719334610215442],["Composer test script",1.3586625,"Presence of a test script is a recorded feature; adjusted association is small.",0.8567662426822187,2.154570953298779,0.19261919208605072],["SQLite test database",0.0744708,"Strong association with lower odds of complete pre-test withholding.",0.04872236594382193,0.11382662397689149,3.5964893534958546e-33],["Flagged PHP extensions",3.1443128,"Dependency on pcntl/posix/exif/sockets predicts elevated withholding odds.",1.9078354894770846,5.182156890745415,6.986632931361535e-06],["Laravel 10–11 vs 12–13",2.2344708,"Older Laravel generations have higher odds of complete NR.",1.4147625834361282,3.529114908138233,0.0005649120046873203],["Laravel ≤ 9 vs 12–13",8.2611234,"Oldest Laravel generations show the largest adjusted odds ratio in this model.",4.34970271658027,15.689844566445899,1.1037963614641496e-10]]},"fail":{"label":"FAIL in every OS that reached a verdict","n":365,"r2":"0.09","note":"Outcome: FAIL on every OS where a test verdict was recorded. Adjusted logistic regression on the observed-verdict subset; agreement and significance do not imply causal effects.","data":[["Stars per 10×",1.3263954,"This adjusted result is not evidence that popular projects are less portable.",0.9117707312737762,1.9295692027474403,0.13967207932045805],["Docker/Compose files",0.9994845,"No clear adjusted difference in complete failure odds.",0.6190419532888002,1.6137344823218527,0.9983169126049727],["Age per year",0.8762077,"Age has a negative adjusted association in the reported model.",0.7941807581650779,0.9667066909733962,0.008408994330528266],["Repository size per 10×",1.6425564,"Larger repositories have higher modeled odds of failing after reaching tests.",1.1653693386201014,2.3151385037439116,0.00459760109903721],["Composer test script",0.9598895,"Little observed association.",0.5163962340436747,1.7842650616724964,0.8970205940830732],["SQLite test database",0.2975936,"Associated with lower odds of complete test failure.",0.15754803227889488,0.5621267203061039,0.00018757736334842751],["Flagged PHP extensions",2.0503919,"Associated with higher failure odds in the fitted model.",0.9646133398779431,4.358333621028046,0.06199188587655326],["Laravel 10–11 vs 12–13",1.1550946,"Small adjusted association in this outcome.",0.5451089905307206,2.4476639109750224,0.7066799302763347],["Laravel ≤ 9 vs 12–13",1.5604697,"Modest adjusted association, unlike the all-NR model.",0.4784518275030038,5.089468967692615,0.46065810782573036]]}};
 const rqCards=[
  ['RQ1','How common is OS-dependent behaviour?','T1–T4 prevalence estimands, evidence bounds, conditional verdict divergence','4 → 15 → 86 → 636 repositories, with different definitions'],
  ['RQ2','At which stage does OS divergence appear?','TRR, PER, PGP, VSD, 3VSC, CES, VA / κ, Δ, directional dominance','Linux–Windows TRR gap +7.71 pp; agreement 96.97% in fully tested triplets'],
@@ -99,13 +76,29 @@ function drawRates(){const k=outcomeMap[activeOutcome];$('#smRateTitle').textCon
  const chosen=rates.find(x=>x.os==='Windows'),trr=chosen.R/921,per=chosen.E/chosen.R,pgp=chosen.V/chosen.E,vsd=chosen.V/921;
  $('#smFactorLine').innerHTML=`<div><b>${(100*trr).toFixed(2)}%</b><small>Reach a verdict · TRR</small></div><span>×</span><div><b>${(100*per).toFixed(2)}%</b><small>Parser evidence · PER</small></div><span>×</span><div><b>${(100*pgp).toFixed(2)}%</b><small>Given evidence, PASS · PGP</small></div><span>=</span><div class="sm-factor-result"><b>${(100*vsd).toFixed(2)}%</b><small>Verified success · VSD</small></div>`;
 }
+function formatModelP(p){
+ if(p<0.001)return p.toExponential(2);
+ return p.toFixed(p<0.01?4:3).replace(/0+$/,'').replace(/\.$/,'');
+}
 function drawModel(){
  const model=modelSpecs[activeModel];$('#smModelName').textContent=model.label;
  $('#smModelCaption').textContent=`${fmt(model.n)} repositories · McFadden R² ${model.r2}`;
- $('#smModelNotes').textContent=model.note+' Point estimates (not confidence intervals) are shown.';
- const min=.05,max=16,zeroPct=100*Math.log(1/min)/Math.log(max/min);
- $('#smModelRows').innerHTML=`<div class="sm-or-axis" style="--neutral:${zeroPct}%"><span>OR 0.05</span><span>OR 1 (no association)</span><span>OR 16</span></div>`+model.data.map((x,i)=>{const pos=Math.max(2,Math.min(98,100*Math.log(x[1]/min)/Math.log(max/min)));return `<button type="button" class="sm-or-row" data-smor="${i}" aria-label="${safe(x[0])}, adjusted odds ratio ${x[1]}"><span class="sm-or-label">${safe(x[0])}</span><span class="sm-or-range"><i class="sm-or-neutral" style="left:${zeroPct}%"></i><i class="sm-or-dot ${x[1]<1?'lower':'higher'}" style="left:${pos}%"></i></span><b>${x[1].toFixed(2)}</b></button>`}).join('');
- $$('[data-smor]').forEach(b=>b.onclick=()=>{const x=model.data[+b.dataset.smor];popup(x[0],`<p><strong>Adjusted odds ratio: ${x[1].toFixed(2)}</strong> for <em>${model.label}</em>.</p><p>${safe(x[2])}</p><p>Odds ratios describe an association adjusted for the other listed variables. Values greater than 1 mean higher odds; below 1 mean lower odds. They do not establish causation. The plot shows point estimates only.</p><p class="dialog-source"><small>Source: JSS manuscript, Figure 8 and §6.4.6.</small></p>`,'REPOSITORY-LEVEL MODEL')});
+ $('#smModelNotes').textContent=model.note+' Displayed confidence intervals and p-values come from results/t_repo_models.csv.';
+ const min=.04,max=20,scale=v=>100*Math.log(v/min)/Math.log(max/min);
+ const clamp=v=>Math.max(1,Math.min(99,v));
+ const zeroPct=scale(1);
+ const legend='<div class="sm-or-legend"><span><i class="sm-legend-dot significant"></i> p &lt; 0.05 (filled magenta)</span><span><i class="sm-legend-dot nonsignificant"></i> p ≥ 0.05 (hollow grey)</span><span>Horizontal bars: 95% Wald CI</span></div>';
+ const axis=`<div class="sm-or-axis" style="--neutral:${zeroPct}%"><span>OR 0.04</span><span>OR 1 (no association)</span><span>OR 20</span></div>`;
+ $('#smModelRows').innerHTML=legend+axis+model.data.map((x,i)=>{
+  const [name,or,_,lo,hi,p]=x,significant=p<0.05;
+  const point=clamp(scale(or)),left=clamp(scale(lo)),right=clamp(scale(hi));
+  const cls=significant?'significant':'nonsignificant';
+  return `<button type="button" class="sm-or-row" data-smor="${i}" aria-label="${safe(name)}: adjusted odds ratio ${or.toFixed(2)}, 95% confidence interval ${lo.toFixed(2)} to ${hi.toFixed(2)}, p value ${formatModelP(p)}, ${significant?'statistically significant':'not statistically significant'}"><span class="sm-or-label">${safe(name)}</span><span class="sm-or-range"><i class="sm-or-neutral" style="left:${zeroPct}%"></i><i class="sm-or-ci ${cls}" style="left:${left}%;width:${Math.max(.6,right-left)}%"></i><i class="sm-or-dot ${cls}" style="left:${point}%"></i></span><b>${or.toFixed(2)}</b></button>`;
+ }).join('');
+ $$('#smModelRows [data-smor]').forEach(b=>b.onclick=()=>{
+  const x=model.data[+b.dataset.smor],significant=x[5]<0.05;
+  popup(x[0],`<p><strong>Adjusted odds ratio: ${x[1].toFixed(2)}</strong>; 95% Wald CI [${x[3].toFixed(2)}, ${x[4].toFixed(2)}]; <strong>p = ${formatModelP(x[5])}</strong> (${significant?'p < 0.05, significant':'p ≥ 0.05, not significant'}).</p><p>${safe(x[2])}</p><p>The <b>filled magenta marker</b> indicates statistical significance, as in the manuscript. Position left or right of OR = 1 indicates <b>lower or higher odds</b>, not significance. These are observational adjusted associations, not causal effects.</p><p class="dialog-source"><small>Source: results/t_repo_models.csv; JSS manuscript Figure 8 (95% Wald CI) and repository-level analysis.</small></p>`,'REPOSITORY-LEVEL MODEL');
+ });
  $$('#smModelToggle button').forEach(x=>{x.classList.toggle('active',x.dataset.smmodel===activeModel);x.setAttribute('aria-pressed',String(x.dataset.smmodel===activeModel))});
 }
 function render(){
