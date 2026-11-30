@@ -1,0 +1,8 @@
+locus,differential NOT_RUN,parser-backed divergence
+"Cache, queue, session drivers",2,0
+Composer dependency / PHP extension,30,0
+External service / network,1,1
+Model / database access,0,1
+Protocol / evidence collection,2,0
+Storage / filesystem,0,1
+Test code (path handling),0,1

@@ -1,0 +1,11 @@
+criterion,satisfied,n
+Not archived,921,921
+Not a fork,921,921
+Confirmed Laravel application,921,921
+tests directory present,921,921
+PHPUnit configuration present,920,921
+composer.json present,921,921
+"composer.lock present (recorded, not required)",873,921
+Recent activity (push since Jan 2025),921,921
+Valid frozen SHA,921,921
+No Docker/Compose files (proposal criterion),553,921

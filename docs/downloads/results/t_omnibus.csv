@@ -1,0 +1,8 @@
+endpoint,population,n,Q,p,p_exact,linux,windows,macos
+reachability,All repositories,921,130.86111111111111,3.8359308922077194e-29,,370,299,365
+composer_stage_stop,All repositories,921,106.40677966101696,7.835403713011564e-24,,39,96,41
+db_preflight_stop,All repositories,921,8.0,0.018315638888734182,0.037037037037037035,443,447,443
+composer_full_pass,Full-installation triplets,350,98.15686274509804,4.847391248455746e-22,,313,262,311
+composer_diag_pass,Diagnostic-installation triplets,320,91.0,1.736205283100294e-20,,301,251,296
+parsed_test_pass,Harmonized parser-backed triplets,132,0.5,0.7788007830714049,1.0,58,57,58
+parsed_test_pass_180,All parser-backed triplets (sensitivity),180,0.5,0.7788007830714049,1.0,106,105,106

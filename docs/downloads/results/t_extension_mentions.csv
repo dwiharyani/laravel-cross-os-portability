@@ -1,0 +1,7 @@
+ext,CONFIGURABLE_EXTENSION_MISSING,WINDOWS_NATIVE_PHP_EXTENSION_CONSTRAINT,runs
+exif,14,2,16
+imagick,2,0,2
+pcntl,1,13,14
+posix,1,13,14
+sockets,3,2,5
+xsl,1,0,1

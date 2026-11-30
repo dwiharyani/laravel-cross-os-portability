@@ -1,0 +1,272 @@
+{
+  "project": "Cross-OS Portability of Laravel Applications — SWE 539: Software Metrics",
+  "source_latex_zip": "Laravel_CrossOS_SWE539_Final_Report_LaTeX_Updated.zip",
+  "source_latex_sha256": "9fd819ec72634eb1de5c4be95cc25ab35a0215e4cc0e0350bfd17a52e67f232b",
+  "data_file_count": 9,
+  "results_file_count": 31,
+  "results_csv_count": 30,
+  "source_note": "All data/ and results/ bytes copied verbatim from source LaTeX project; the standalone archives preserve directory names.",
+  "archive_files": {
+    "data": {
+      "path": "downloads/SWE539_Laravel_CrossOS_Data_9_Files.zip",
+      "size_bytes": 246753,
+      "sha256": "674854149a727225f29db9945a36be55b7a69b528eb7a60c1a5db7253123f45e"
+    },
+    "results": {
+      "path": "downloads/SWE539_Laravel_CrossOS_Results_31_Files.zip",
+      "size_bytes": 52315,
+      "sha256": "51c15158670c5a9256b04b54385f6e58fa54800ed7024a117a6506695475f143"
+    },
+    "both": {
+      "path": "downloads/SWE539_Laravel_CrossOS_Data_and_Results_40_Files.zip",
+      "size_bytes": 298578,
+      "sha256": "3cdfafc52b85e00bce4bf9a86ba0334cb9fd202877ffc897fbccbad6338f7031"
+    }
+  },
+  "files": {
+    "data": [
+      {
+        "name": "composer_evidence_2763.csv",
+        "size_bytes": 124889,
+        "sha256": "8688632b7d9e0f3cb1a84d6faff2d5e35329d48a2bfcdbc63eefd1b0d6ca23db",
+        "path": "downloads/data/composer_evidence_2763.csv"
+      },
+      {
+        "name": "differential_notrun_75.csv",
+        "size_bytes": 41053,
+        "sha256": "b3990aa2b38a8acd806057d4baecd2dd71dfdac15fe2ffae4758965dba356d11",
+        "path": "downloads/data/differential_notrun_75.csv"
+      },
+      {
+        "name": "divergence_cases_4.csv",
+        "size_bytes": 3006,
+        "sha256": "3f8956f375d79c81b5bb552970b0ee534bf83c0acee0f531adc97f8f03ec9736",
+        "path": "downloads/data/divergence_cases_4.csv"
+      },
+      {
+        "name": "execution_matrix_sample.csv",
+        "size_bytes": 28397,
+        "sha256": "1ea2b81112cc5fff318a04d916f9ff8d3b93f9e2bac825bb0def92cff90abefe",
+        "path": "downloads/data/execution_matrix_sample.csv"
+      },
+      {
+        "name": "llm_repair_cases.csv",
+        "size_bytes": 1566,
+        "sha256": "0bf2e64dbc338b721ea4a789496e35aa6e36f950e4dbfc5bec8d2ef98a34033b",
+        "path": "downloads/data/llm_repair_cases.csv"
+      },
+      {
+        "name": "os_records_2763.csv",
+        "size_bytes": 760302,
+        "sha256": "aec18ab4d992ae2de9f7c2aa69dce9620f077eedf6f02b76bdc98dd351c5b4a8",
+        "path": "downloads/data/os_records_2763.csv"
+      },
+      {
+        "name": "qc_warnings_16.csv",
+        "size_bytes": 4547,
+        "sha256": "6bfc4639d76fa46e282b81988d608e7b2dcaf8b2a2381724f9aec56bef245f5f",
+        "path": "downloads/data/qc_warnings_16.csv"
+      },
+      {
+        "name": "repo_static_metadata_921.csv",
+        "size_bytes": 538171,
+        "sha256": "695f387a264a6ae13a3f13841abf413982b0f78c612699d0974892093795e738",
+        "path": "downloads/data/repo_static_metadata_921.csv"
+      },
+      {
+        "name": "sampling_frame_921.csv",
+        "size_bytes": 326774,
+        "sha256": "8d92bc1b4ab81dd65f79bcbabeb923d0d67b9c8557972f423b8c42bbc4382e47",
+        "path": "downloads/data/sampling_frame_921.csv"
+      }
+    ],
+    "results": [
+      {
+        "name": "numbers.json",
+        "size_bytes": 51001,
+        "sha256": "52667c905ab0a989f7a6ab4edf54f1d8dd801ac7732a8b1e68bf10c69c7bf75e",
+        "path": "downloads/results/numbers.json"
+      },
+      {
+        "name": "t_architectural_loci.csv",
+        "size_bytes": 278,
+        "sha256": "7762c39cc7883665bb238f1ad4c729d4eb0801d7d112652ce9ab0c2f5874535e",
+        "path": "downloads/results/t_architectural_loci.csv"
+      },
+      {
+        "name": "t_characteristics_by_laravel.csv",
+        "size_bytes": 360,
+        "sha256": "f056167c47e71643079ef086dec7769d4e8b5a91a61f80dbcb72f1d3183f1793",
+        "path": "downloads/results/t_characteristics_by_laravel.csv"
+      },
+      {
+        "name": "t_cohort_replication.csv",
+        "size_bytes": 1589,
+        "sha256": "3a33b8f295fad3caa6579a344d00df02fef5fbac726c62e5e6b437ecfce05bbe",
+        "path": "downloads/results/t_cohort_replication.csv"
+      },
+      {
+        "name": "t_directional_dominance.csv",
+        "size_bytes": 1356,
+        "sha256": "b3e0e30ac22dc1c57d648f6f1aee53f0269659650e49fe6576bbf57e5567ca47",
+        "path": "downloads/results/t_directional_dominance.csv"
+      },
+      {
+        "name": "t_diversity.csv",
+        "size_bytes": 767,
+        "sha256": "a9da786f340abcccf5adef4553084ca7ed41933fa177e1bd9b1170289f1bfd2a",
+        "path": "downloads/results/t_diversity.csv"
+      },
+      {
+        "name": "t_eligibility.csv",
+        "size_bytes": 381,
+        "sha256": "a5934b043fd8301068f54934aef6ed0d95dc6087460661840c966ba44cf2ba5c",
+        "path": "downloads/results/t_eligibility.csv"
+      },
+      {
+        "name": "t_extension_mentions.csv",
+        "size_bytes": 159,
+        "sha256": "0967f7a6324b58ef02637bcc7112d628bbd03247d212c0ccce3c3d2355a84c92",
+        "path": "downloads/results/t_extension_mentions.csv"
+      },
+      {
+        "name": "t_frame_strata.csv",
+        "size_bytes": 903,
+        "sha256": "6f0d4031211d53d0dce9fc033806b4afb2b6860d86fe76ac34a485cf48970c7a",
+        "path": "downloads/results/t_frame_strata.csv"
+      },
+      {
+        "name": "t_label_audit.csv",
+        "size_bytes": 4222,
+        "sha256": "310f6ac92ff608f38586a9c9e75750d02bbdabfc1c28c397ba0e443eb92891e5",
+        "path": "downloads/results/t_label_audit.csv"
+      },
+      {
+        "name": "t_llm_repair.csv",
+        "size_bytes": 1566,
+        "sha256": "0bf2e64dbc338b721ea4a789496e35aa6e36f950e4dbfc5bec8d2ef98a34033b",
+        "path": "downloads/results/t_llm_repair.csv"
+      },
+      {
+        "name": "t_matched_attribution.csv",
+        "size_bytes": 11450,
+        "sha256": "696248f208537638e8cb2ba994b8993035c883d6a2003a0da8caa8f18ee2651e",
+        "path": "downloads/results/t_matched_attribution.csv"
+      },
+      {
+        "name": "t_notrun_category_by_os.csv",
+        "size_bytes": 458,
+        "sha256": "1b7c265487e17bd52ae4244e3ba63d2b7901d5a7b83160fc580c5f7d0e254b42",
+        "path": "downloads/results/t_notrun_category_by_os.csv"
+      },
+      {
+        "name": "t_notrun_os_invariance.csv",
+        "size_bytes": 1162,
+        "sha256": "9fb8d196286864f4256ded7de32bd777742a4144e31ddd3469b9b44e9dc8515c",
+        "path": "downloads/results/t_notrun_os_invariance.csv"
+      },
+      {
+        "name": "t_notrun_stage_by_os.csv",
+        "size_bytes": 141,
+        "sha256": "768366cd054ea9d565413b8e93b3a3c5bdda43e5af16124047ec4ea280dde696",
+        "path": "downloads/results/t_notrun_stage_by_os.csv"
+      },
+      {
+        "name": "t_notrun_stage_share.csv",
+        "size_bytes": 164,
+        "sha256": "d6e93c836542f519f7ddf2d676c08a9d249d36e8c9d8305bd92aa087a3f4a12a",
+        "path": "downloads/results/t_notrun_stage_share.csv"
+      },
+      {
+        "name": "t_omnibus.csv",
+        "size_bytes": 727,
+        "sha256": "24785eae5f34fadcd54ff25262d2bc9efc035a05e82893618b5f799e44c433e3",
+        "path": "downloads/results/t_omnibus.csv"
+      },
+      {
+        "name": "t_outcomes_by_cohort_compact.csv",
+        "size_bytes": 1644,
+        "sha256": "512bef126c21bf6c27133fedfd1175d3bcbc3ee6e551d863126e64c6106f0f6a",
+        "path": "downloads/results/t_outcomes_by_cohort_compact.csv"
+      },
+      {
+        "name": "t_outcomes_by_os_cohort.csv",
+        "size_bytes": 2237,
+        "sha256": "e6cd53c1658bae602ed35f80691fb064e1eccab5abc34ca0529ac9b7e03ec2d9",
+        "path": "downloads/results/t_outcomes_by_os_cohort.csv"
+      },
+      {
+        "name": "t_paired_endpoints.csv",
+        "size_bytes": 5047,
+        "sha256": "30e7b1aae650b4f14daf1b5d809c2928bbc65b6627b6a53a15cbdd682e3776f4",
+        "path": "downloads/results/t_paired_endpoints.csv"
+      },
+      {
+        "name": "t_pairwise_available_case.csv",
+        "size_bytes": 272,
+        "sha256": "674ac8c60528cc27c4208d2192ff8333d59d76673138bfee1edad9d7d63b48c7",
+        "path": "downloads/results/t_pairwise_available_case.csv"
+      },
+      {
+        "name": "t_prevalence_tiers.csv",
+        "size_bytes": 517,
+        "sha256": "14bca6005673b44455d4f267b93524d7863d190e00743b6d9213136c094af6b2",
+        "path": "downloads/results/t_prevalence_tiers.csv"
+      },
+      {
+        "name": "t_reachability_typology.csv",
+        "size_bytes": 154,
+        "sha256": "e0bc6aa7070847e250dbb88ff253d561e25af329be70a766b4f4b20078f9bd8c",
+        "path": "downloads/results/t_reachability_typology.csv"
+      },
+      {
+        "name": "t_repo_bivariate.csv",
+        "size_bytes": 1290,
+        "sha256": "4834c9b7d285a1ed544c809228fabdaf50ca109d13fa5f153a6edc6564950110",
+        "path": "downloads/results/t_repo_bivariate.csv"
+      },
+      {
+        "name": "t_repo_level.csv",
+        "size_bytes": 91706,
+        "sha256": "c9574c24656116ef9553084382094268e8e1a245b64c4a971bb6bb8df18412bf",
+        "path": "downloads/results/t_repo_level.csv"
+      },
+      {
+        "name": "t_repo_models.csv",
+        "size_bytes": 5841,
+        "sha256": "67c9e3672eb11539566fbaba970b7847c8d52b287ec14c0745ba1db22fca5256",
+        "path": "downloads/results/t_repo_models.csv"
+      },
+      {
+        "name": "t_six_state_transitions.csv",
+        "size_bytes": 4433,
+        "sha256": "70d0629331a6efd1c665d9fa69fd6a6f8fa9b6ffa6f66ef39617119fe79e2838",
+        "path": "downloads/results/t_six_state_transitions.csv"
+      },
+      {
+        "name": "t_stage_decomposition.csv",
+        "size_bytes": 1538,
+        "sha256": "d9fd92d80b24e02e5c46fabd57ecb40313497b771c98b89c56f4cbfdbd42d88f",
+        "path": "downloads/results/t_stage_decomposition.csv"
+      },
+      {
+        "name": "t_static_predictors.csv",
+        "size_bytes": 1909,
+        "sha256": "3636e03149d4ad69f591cf36708edadec756420a8bd7e34deab5b9f512cbffcd",
+        "path": "downloads/results/t_static_predictors.csv"
+      },
+      {
+        "name": "t_static_rule.csv",
+        "size_bytes": 398,
+        "sha256": "be04afdb37bb720110f43d6d6d56a6ff0c33a29d4121729b01547223e1f78d1c",
+        "path": "downloads/results/t_static_rule.csv"
+      },
+      {
+        "name": "t_windows_excess_by_category.csv",
+        "size_bytes": 421,
+        "sha256": "53055cc4ed4c7416dbbf83e65ed49abf6296d9265e77d9cee8ad6d3785d10096",
+        "path": "downloads/results/t_windows_excess_by_category.csv"
+      }
+    ]
+  }
+}

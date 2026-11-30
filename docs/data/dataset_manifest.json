@@ -50,5 +50,26 @@
     "docker_inclusive_candidates": 923,
     "final_frozen_sample": 921,
     "source": "Project documentation workbook and September 2026 prefilter logs; 923→921 follows final Stage 4 sample"
+  },
+  "final_report": {
+    "name": "Final Report — SWE 539: Software Metrics",
+    "source_zip": "Laravel_CrossOS_JSS_Citation_Claims_Corrected_v2.zip",
+    "sha256": "ce91ddb8a916044faa9d2ee5bc5ce92629323eb72428df0153789b722517bafb",
+    "figures_origin": "results/t_*.csv and results/numbers.json from reviewed manuscript ZIP",
+    "local_pdf": "SWE539_Final_Report_Laravel_Cross_OS.pdf",
+    "data_tables": 30,
+    "file_count": 30,
+    "caution": "Historical and harmonized cohorts differ in evidence completeness. T4 is a bound; local repairs are not full three-OS reruns."
+  },
+  "complete_downloads": {
+    "original_latex_source": "Laravel_CrossOS_SWE539_Final_Report_LaTeX_Updated.zip",
+    "data_files": 9,
+    "results_files": 31,
+    "archives": {
+      "data": "downloads/SWE539_Laravel_CrossOS_Data_9_Files.zip",
+      "results": "downloads/SWE539_Laravel_CrossOS_Results_31_Files.zip",
+      "both": "downloads/SWE539_Laravel_CrossOS_Data_and_Results_40_Files.zip"
+    },
+    "file_hash_manifest": "downloads/manifest.json"
   }
 }

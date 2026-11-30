@@ -1,0 +1,2306 @@
+{
+ "sha_consistent_triplets": true,
+ "n_repos": 921,
+ "n_records": 2763,
+ "cohorts": {
+  "BULK_471": 471,
+  "PRIOR_445": 445,
+  "A01_SUPPLEMENTAL_V3_3": 5
+ },
+ "outcomes": {
+  "linux": {
+   "n": 921,
+   "PASS_VERIFIED": 126,
+   "PASS_UNVERIFIED": 6,
+   "FAIL_PARSED": 101,
+   "FAIL_RECORDED": 137,
+   "NOT_RUN": 526,
+   "INTERRUPTED": 25,
+   "reached": 370,
+   "parsed": 227,
+   "trr": 0.4017372421281216,
+   "trr_lo": 0.37054679990338846,
+   "trr_hi": 0.433743980669099,
+   "per": 0.6135135135135135,
+   "vsd": 0.13680781758957655,
+   "vsd_lo": 0.1161176227040664,
+   "vsd_hi": 0.16051515189811116,
+   "pass_given_parsed": 0.5550660792951542
+  },
+  "windows": {
+   "n": 921,
+   "PASS_VERIFIED": 109,
+   "PASS_UNVERIFIED": 6,
+   "FAIL_PARSED": 76,
+   "FAIL_RECORDED": 108,
+   "NOT_RUN": 594,
+   "INTERRUPTED": 28,
+   "reached": 299,
+   "parsed": 185,
+   "trr": 0.3246471226927253,
+   "trr_lo": 0.2951890243306055,
+   "trr_hi": 0.3555619266357672,
+   "per": 0.6187290969899666,
+   "vsd": 0.11834961997828447,
+   "vsd_lo": 0.09905625150784168,
+   "vsd_hi": 0.14081346530132247,
+   "pass_given_parsed": 0.5891891891891892
+  },
+  "macos": {
+   "n": 921,
+   "PASS_VERIFIED": 129,
+   "PASS_UNVERIFIED": 6,
+   "FAIL_PARSED": 99,
+   "FAIL_RECORDED": 131,
+   "NOT_RUN": 531,
+   "INTERRUPTED": 25,
+   "reached": 365,
+   "parsed": 228,
+   "trr": 0.3963083604777416,
+   "trr_lo": 0.3652123103361234,
+   "trr_hi": 0.4282658061795955,
+   "per": 0.6246575342465753,
+   "vsd": 0.14006514657980457,
+   "vsd_lo": 0.11914304449991403,
+   "vsd_hi": 0.16397732853632474,
+   "pass_given_parsed": 0.5657894736842105
+  }
+ },
+ "pooled": {
+  "PASS_VERIFIED": 364,
+  "PASS_UNVERIFIED": 18,
+  "FAIL_PARSED": 276,
+  "FAIL_RECORDED": 376,
+  "NOT_RUN": 1651,
+  "INTERRUPTED": 78
+ },
+ "pooled_reached": 1034,
+ "pooled_parsed": 640,
+ "ladder": {
+  "records": 921,
+  "all3_reached": 299,
+  "all3_parsed": 180,
+  "all3_pass": 103,
+  "all3_pass_lo": 0.09307149265211852,
+  "all3_pass_hi": 0.13382302728892326
+ },
+ "ladder_by_cohort": {
+  "PRIOR_445": {
+   "n": 445,
+   "reached": 153,
+   "parsed": 48,
+   "passed": 48
+  },
+  "A01_SUPPLEMENTAL_V3_3": {
+   "n": 5,
+   "reached": 0,
+   "parsed": 0,
+   "passed": 0
+  },
+  "BULK_471": {
+   "n": 471,
+   "reached": 146,
+   "parsed": 132,
+   "passed": 55
+  }
+ },
+ "decomposition": [
+  {
+   "contrast": "windows-linux",
+   "component": "reachability",
+   "log_ratio": -0.21306,
+   "ci_lo": -0.26486,
+   "ci_hi": -0.16551,
+   "share_of_total": 1.47004,
+   "ratio": 0.80811
+  },
+  {
+   "contrast": "windows-linux",
+   "component": "parser_evidence",
+   "log_ratio": 0.00847,
+   "ci_lo": -0.04355,
+   "ci_hi": 0.05941,
+   "share_of_total": -0.05841,
+   "ratio": 1.0085
+  },
+  {
+   "contrast": "windows-linux",
+   "component": "pass_given_parsed",
+   "log_ratio": 0.05966,
+   "ci_lo": -0.0045,
+   "ci_hi": 0.12482,
+   "share_of_total": -0.41164,
+   "ratio": 1.06148
+  },
+  {
+   "contrast": "windows-linux",
+   "component": "total",
+   "log_ratio": -0.14493,
+   "ci_lo": -0.23748,
+   "ci_hi": -0.06169,
+   "share_of_total": 1.0,
+   "ratio": 0.86508
+  },
+  {
+   "contrast": "windows-macos",
+   "component": "reachability",
+   "log_ratio": -0.19945,
+   "ci_lo": -0.25017,
+   "ci_hi": -0.15193,
+   "share_of_total": 1.18395,
+   "ratio": 0.81918
+  },
+  {
+   "contrast": "windows-macos",
+   "component": "parser_evidence",
+   "log_ratio": -0.00954,
+   "ci_lo": -0.05745,
+   "ci_hi": 0.0379,
+   "share_of_total": 0.05661,
+   "ratio": 0.99051
+  },
+  {
+   "contrast": "windows-macos",
+   "component": "pass_given_parsed",
+   "log_ratio": 0.04053,
+   "ci_lo": -0.02278,
+   "ci_hi": 0.10379,
+   "share_of_total": -0.24056,
+   "ratio": 1.04136
+  },
+  {
+   "contrast": "windows-macos",
+   "component": "total",
+   "log_ratio": -0.16846,
+   "ci_lo": -0.24936,
+   "ci_hi": -0.09441,
+   "share_of_total": 1.0,
+   "ratio": 0.84496
+  },
+  {
+   "contrast": "macos-linux",
+   "component": "reachability",
+   "log_ratio": -0.01361,
+   "ci_lo": -0.02922,
+   "ci_hi": 0.0,
+   "share_of_total": -0.57821,
+   "ratio": 0.98649
+  },
+  {
+   "contrast": "macos-linux",
+   "component": "parser_evidence",
+   "log_ratio": 0.018,
+   "ci_lo": -0.00682,
+   "ci_hi": 0.0464,
+   "share_of_total": 0.76502,
+   "ratio": 1.01816
+  },
+  {
+   "contrast": "macos-linux",
+   "component": "pass_given_parsed",
+   "log_ratio": 0.01913,
+   "ci_lo": -0.01242,
+   "ci_hi": 0.05315,
+   "share_of_total": 0.8132,
+   "ratio": 1.01932
+  },
+  {
+   "contrast": "macos-linux",
+   "component": "total",
+   "log_ratio": 0.02353,
+   "ci_lo": -0.01588,
+   "ci_hi": 0.06694,
+   "share_of_total": 1.0,
+   "ratio": 1.02381
+  }
+ ],
+ "composer_full_n": 350,
+ "composer_full_pass": {
+  "linux": 313,
+  "windows": 262,
+  "macos": 311
+ },
+ "composer_full_desc": {
+  "linux": [
+   317,
+   355
+  ],
+  "windows": [
+   262,
+   350
+  ],
+  "macos": [
+   315,
+   355
+  ]
+ },
+ "composer_diag_n": 320,
+ "composer_diag_pass": {
+  "linux": 301,
+  "windows": 251,
+  "macos": 296
+ },
+ "composer_diag_desc": {
+  "linux": [
+   302,
+   323
+  ],
+  "windows": [
+   253,
+   323
+  ],
+  "macos": [
+   297,
+   322
+  ]
+ },
+ "composer_channel_counts": {
+  "V2_FULL_PROTOCOL": 1060,
+  "V3_3_DIAGNOSTIC_NO_SCRIPTS_NO_PLUGINS": 968,
+  "LEGACY_SOURCE_NOT_EXPLICIT": 435,
+  "NO_VALID_COMPOSER_EVIDENCE": 300
+ },
+ "harmonized_triplets": 132,
+ "omnibus": [
+  {
+   "endpoint": "reachability",
+   "population": "All repositories",
+   "n": 921,
+   "Q": 130.86111111111111,
+   "p": 3.8359308922077194e-29,
+   "p_exact": NaN,
+   "linux": 370,
+   "windows": 299,
+   "macos": 365
+  },
+  {
+   "endpoint": "composer_stage_stop",
+   "population": "All repositories",
+   "n": 921,
+   "Q": 106.40677966101696,
+   "p": 7.835403713011564e-24,
+   "p_exact": NaN,
+   "linux": 39,
+   "windows": 96,
+   "macos": 41
+  },
+  {
+   "endpoint": "db_preflight_stop",
+   "population": "All repositories",
+   "n": 921,
+   "Q": 8.0,
+   "p": 0.018315638888734182,
+   "p_exact": 0.037037037037037035,
+   "linux": 443,
+   "windows": 447,
+   "macos": 443
+  },
+  {
+   "endpoint": "composer_full_pass",
+   "population": "Full-installation triplets",
+   "n": 350,
+   "Q": 98.15686274509804,
+   "p": 4.847391248455746e-22,
+   "p_exact": NaN,
+   "linux": 313,
+   "windows": 262,
+   "macos": 311
+  },
+  {
+   "endpoint": "composer_diag_pass",
+   "population": "Diagnostic-installation triplets",
+   "n": 320,
+   "Q": 91.0,
+   "p": 1.736205283100294e-20,
+   "p_exact": NaN,
+   "linux": 301,
+   "windows": 251,
+   "macos": 296
+  },
+  {
+   "endpoint": "parsed_test_pass",
+   "population": "Harmonized parser-backed triplets",
+   "n": 132,
+   "Q": 0.5,
+   "p": 0.7788007830714049,
+   "p_exact": 1.0,
+   "linux": 58,
+   "windows": 57,
+   "macos": 58
+  },
+  {
+   "endpoint": "parsed_test_pass_180",
+   "population": "All parser-backed triplets (sensitivity)",
+   "n": 180,
+   "Q": 0.5,
+   "p": 0.7788007830714049,
+   "p_exact": 1.0,
+   "linux": 106,
+   "windows": 105,
+   "macos": 106
+  }
+ ],
+ "paired": [
+  {
+   "endpoint": "reachability",
+   "population": "All repositories",
+   "pair": "Linux-Windows",
+   "n": 921,
+   "both": 299,
+   "a_only": 71,
+   "b_only": 0,
+   "neither": 551,
+   "rate_a": 0.4017372421281216,
+   "rate_b": 0.3246471226927253,
+   "delta": 0.07709011943539631,
+   "ci_lo": 0.06080347448425624,
+   "ci_hi": 0.09554831704668838,
+   "p_exact": 8.470329472543003e-22,
+   "dominance": 1.0,
+   "dom_lo": 0.9493705920455963,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 18.75136665434817,
+   "or_hi": 1e+99,
+   "p_holm": 2.541098841762901e-21
+  },
+  {
+   "endpoint": "reachability",
+   "population": "All repositories",
+   "pair": "Linux-macOS",
+   "n": 921,
+   "both": 364,
+   "a_only": 6,
+   "b_only": 1,
+   "neither": 550,
+   "rate_a": 0.4017372421281216,
+   "rate_b": 0.3963083604777416,
+   "delta": 0.0054288816503800215,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.125,
+   "dominance": 0.8571428571428571,
+   "dom_lo": 0.4212768029568048,
+   "dom_hi": 0.9963897031380994,
+   "or_cond": 6.0,
+   "or_lo": 0.7279417951607722,
+   "or_hi": 275.98553283885803,
+   "p_holm": 0.125
+  },
+  {
+   "endpoint": "reachability",
+   "population": "All repositories",
+   "pair": "Windows-macOS",
+   "n": 921,
+   "both": 299,
+   "a_only": 0,
+   "b_only": 66,
+   "neither": 556,
+   "rate_a": 0.3246471226927253,
+   "rate_b": 0.3963083604777416,
+   "delta": -0.07166123778501629,
+   "ci_lo": -0.08903365906623235,
+   "ci_hi": -0.05537459283387622,
+   "p_exact": 2.710505431213761e-20,
+   "dominance": 0.0,
+   "dom_lo": 0.0,
+   "dom_hi": 0.054358847170121974,
+   "or_cond": 0.0,
+   "or_lo": 0.0,
+   "or_hi": 0.05748358878782975,
+   "p_holm": 5.421010862427522e-20
+  },
+  {
+   "endpoint": "composer_stage_stop",
+   "population": "All repositories",
+   "pair": "Linux-Windows",
+   "n": 921,
+   "both": 38,
+   "a_only": 1,
+   "b_only": 58,
+   "neither": 824,
+   "rate_a": 0.04234527687296417,
+   "rate_b": 0.10423452768729642,
+   "delta": -0.06188925081433225,
+   "ci_lo": -0.0781758957654723,
+   "ci_hi": -0.04668838219326819,
+   "p_exact": 2.0816681711721685e-16,
+   "dominance": 0.01694915254237288,
+   "dom_lo": 0.0004290233327235946,
+   "dom_hi": 0.09085593288664927,
+   "or_cond": 0.017241379310344827,
+   "or_lo": 0.0004292074727439811,
+   "or_hi": 0.0999356825537327,
+   "p_holm": 6.245004513516506e-16
+  },
+  {
+   "endpoint": "composer_stage_stop",
+   "population": "All repositories",
+   "pair": "Linux-macOS",
+   "n": 921,
+   "both": 39,
+   "a_only": 0,
+   "b_only": 2,
+   "neither": 880,
+   "rate_a": 0.04234527687296417,
+   "rate_b": 0.04451682953311618,
+   "delta": -0.002171552660152009,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.5,
+   "dominance": 0.0,
+   "dom_lo": 0.0,
+   "dom_hi": 0.841886116991581,
+   "or_cond": 0.0,
+   "or_lo": 0.0,
+   "or_hi": 5.324555320336757,
+   "p_holm": 0.5
+  },
+  {
+   "endpoint": "composer_stage_stop",
+   "population": "All repositories",
+   "pair": "Windows-macOS",
+   "n": 921,
+   "both": 40,
+   "a_only": 56,
+   "b_only": 1,
+   "neither": 824,
+   "rate_a": 0.10423452768729642,
+   "rate_b": 0.04451682953311618,
+   "delta": 0.05971769815418024,
+   "ci_lo": 0.04451682953311618,
+   "ci_hi": 0.07600434310532031,
+   "p_exact": 8.049116928532385e-16,
+   "dominance": 0.9824561403508771,
+   "dom_lo": 0.9060831581080893,
+   "dom_hi": 0.9995559265599107,
+   "or_cond": 56.0,
+   "or_lo": 9.647717489807674,
+   "or_hi": 2250.8797787113995,
+   "p_holm": 1.609823385706477e-15
+  },
+  {
+   "endpoint": "db_preflight_stop",
+   "population": "All repositories",
+   "pair": "Linux-Windows",
+   "n": 921,
+   "both": 443,
+   "a_only": 0,
+   "b_only": 4,
+   "neither": 474,
+   "rate_a": 0.4809989142236699,
+   "rate_b": 0.48534201954397393,
+   "delta": -0.004343105320304018,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.125,
+   "dominance": 0.0,
+   "dom_lo": 0.0,
+   "dom_hi": 0.6023646356164746,
+   "or_cond": 0.0,
+   "or_lo": 0.0,
+   "or_hi": 1.5148668593658703,
+   "p_holm": 0.375
+  },
+  {
+   "endpoint": "db_preflight_stop",
+   "population": "All repositories",
+   "pair": "Linux-macOS",
+   "n": 921,
+   "both": 443,
+   "a_only": 0,
+   "b_only": 0,
+   "neither": 478,
+   "rate_a": 0.4809989142236699,
+   "rate_b": 0.4809989142236699,
+   "delta": 0.0,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 1.0,
+   "dominance": NaN,
+   "dom_lo": NaN,
+   "dom_hi": NaN,
+   "or_cond": 1e+99,
+   "or_lo": NaN,
+   "or_hi": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "endpoint": "db_preflight_stop",
+   "population": "All repositories",
+   "pair": "Windows-macOS",
+   "n": 921,
+   "both": 443,
+   "a_only": 4,
+   "b_only": 0,
+   "neither": 474,
+   "rate_a": 0.48534201954397393,
+   "rate_b": 0.4809989142236699,
+   "delta": 0.004343105320304018,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.125,
+   "dominance": 1.0,
+   "dom_lo": 0.3976353643835253,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 0.6601240193600934,
+   "or_hi": 1e+99,
+   "p_holm": 0.375
+  },
+  {
+   "endpoint": "composer_full_pass",
+   "population": "Full-installation triplets",
+   "pair": "Linux-Windows",
+   "n": 350,
+   "both": 262,
+   "a_only": 51,
+   "b_only": 0,
+   "neither": 37,
+   "rate_a": 0.8942857142857142,
+   "rate_b": 0.7485714285714286,
+   "delta": 0.1457142857142857,
+   "ci_lo": 0.11142857142857143,
+   "ci_hi": 0.18285714285714286,
+   "p_exact": 8.881784197001252e-16,
+   "dominance": 1.0,
+   "dom_lo": 0.9302229692504613,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 13.331363620063634,
+   "or_hi": 1e+99,
+   "p_holm": 2.6645352591003757e-15
+  },
+  {
+   "endpoint": "composer_full_pass",
+   "population": "Full-installation triplets",
+   "pair": "Linux-macOS",
+   "n": 350,
+   "both": 311,
+   "a_only": 2,
+   "b_only": 0,
+   "neither": 37,
+   "rate_a": 0.8942857142857142,
+   "rate_b": 0.8885714285714286,
+   "delta": 0.005714285714285714,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.5,
+   "dominance": 1.0,
+   "dom_lo": 0.15811388300841897,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 0.1878091107778656,
+   "or_hi": 1e+99,
+   "p_holm": 0.5
+  },
+  {
+   "endpoint": "composer_full_pass",
+   "population": "Full-installation triplets",
+   "pair": "Windows-macOS",
+   "n": 350,
+   "both": 262,
+   "a_only": 0,
+   "b_only": 49,
+   "neither": 39,
+   "rate_a": 0.7485714285714286,
+   "rate_b": 0.8885714285714286,
+   "delta": -0.14,
+   "ci_lo": -0.18,
+   "ci_hi": -0.10571428571428572,
+   "p_exact": 3.552713678800501e-15,
+   "dominance": 0.0,
+   "dom_lo": 0.0,
+   "dom_hi": 0.07251926366427738,
+   "or_cond": 0.0,
+   "or_lo": 0.0,
+   "or_hi": 0.0781895093053743,
+   "p_holm": 7.105427357601002e-15
+  },
+  {
+   "endpoint": "composer_diag_pass",
+   "population": "Diagnostic-installation triplets",
+   "pair": "Linux-Windows",
+   "n": 320,
+   "both": 251,
+   "a_only": 50,
+   "b_only": 0,
+   "neither": 19,
+   "rate_a": 0.940625,
+   "rate_b": 0.784375,
+   "delta": 0.15625,
+   "ci_lo": 0.115625,
+   "ci_hi": 0.196875,
+   "p_exact": 1.7763568394002505e-15,
+   "dominance": 1.0,
+   "dom_lo": 0.9288782635358024,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 13.060399108834973,
+   "or_hi": 1e+99,
+   "p_holm": 5.329070518200751e-15
+  },
+  {
+   "endpoint": "composer_diag_pass",
+   "population": "Diagnostic-installation triplets",
+   "pair": "Linux-macOS",
+   "n": 320,
+   "both": 296,
+   "a_only": 5,
+   "b_only": 0,
+   "neither": 19,
+   "rate_a": 0.940625,
+   "rate_b": 0.925,
+   "delta": 0.015625,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.0625,
+   "dominance": 1.0,
+   "dom_lo": 0.4781762498950185,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 0.9163558573154597,
+   "or_hi": 1e+99,
+   "p_holm": 0.0625
+  },
+  {
+   "endpoint": "composer_diag_pass",
+   "population": "Diagnostic-installation triplets",
+   "pair": "Windows-macOS",
+   "n": 320,
+   "both": 251,
+   "a_only": 0,
+   "b_only": 45,
+   "neither": 24,
+   "rate_a": 0.784375,
+   "rate_b": 0.925,
+   "delta": -0.140625,
+   "ci_lo": -0.178125,
+   "ci_hi": -0.103125,
+   "p_exact": 5.684341886080802e-14,
+   "dominance": 0.0,
+   "dom_lo": 0.0,
+   "dom_hi": 0.07870510040684303,
+   "or_cond": 0.0,
+   "or_lo": 0.0,
+   "or_hi": 0.08542878120957702,
+   "p_holm": 1.1368683772161603e-13
+  },
+  {
+   "endpoint": "parsed_test_pass",
+   "population": "Harmonized parser-backed triplets",
+   "pair": "Linux-Windows",
+   "n": 132,
+   "both": 56,
+   "a_only": 2,
+   "b_only": 1,
+   "neither": 73,
+   "rate_a": 0.4393939393939394,
+   "rate_b": 0.4318181818181818,
+   "delta": 0.007575757575757576,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 1.0,
+   "dominance": 0.6666666666666666,
+   "dom_lo": 0.09429932405024609,
+   "dom_hi": 0.9915962413403874,
+   "or_cond": 2.0,
+   "or_lo": 0.10411753745392764,
+   "or_hi": 117.99437388723099,
+   "p_holm": 1.0
+  },
+  {
+   "endpoint": "parsed_test_pass",
+   "population": "Harmonized parser-backed triplets",
+   "pair": "Linux-macOS",
+   "n": 132,
+   "both": 57,
+   "a_only": 1,
+   "b_only": 1,
+   "neither": 73,
+   "rate_a": 0.4393939393939394,
+   "rate_b": 0.4393939393939394,
+   "delta": 0.0,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 1.0,
+   "dominance": 0.5,
+   "dom_lo": 0.01257911709342505,
+   "dom_hi": 0.9874208829065749,
+   "or_cond": 1.0,
+   "or_lo": 0.012739367083666617,
+   "or_hi": 78.49683531626285,
+   "p_holm": 1.0
+  },
+  {
+   "endpoint": "parsed_test_pass",
+   "population": "Harmonized parser-backed triplets",
+   "pair": "Windows-macOS",
+   "n": 132,
+   "both": 56,
+   "a_only": 1,
+   "b_only": 2,
+   "neither": 73,
+   "rate_a": 0.4318181818181818,
+   "rate_b": 0.4393939393939394,
+   "delta": -0.007575757575757576,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 1.0,
+   "dominance": 0.3333333333333333,
+   "dom_lo": 0.008403758659612636,
+   "dom_hi": 0.9057006759497539,
+   "or_cond": 0.5,
+   "or_lo": 0.00847498034911153,
+   "or_hi": 9.604529884722862,
+   "p_holm": 1.0
+  },
+  {
+   "endpoint": "parsed_test_pass_180",
+   "population": "All parser-backed triplets (sensitivity)",
+   "pair": "Linux-Windows",
+   "n": 180,
+   "both": 104,
+   "a_only": 2,
+   "b_only": 1,
+   "neither": 73,
+   "rate_a": 0.5888888888888889,
+   "rate_b": 0.5833333333333334,
+   "delta": 0.005555555555555556,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 1.0,
+   "dominance": 0.6666666666666666,
+   "dom_lo": 0.09429932405024609,
+   "dom_hi": 0.9915962413403874,
+   "or_cond": 2.0,
+   "or_lo": 0.10411753745392764,
+   "or_hi": 117.99437388723099,
+   "p_holm": 1.0
+  },
+  {
+   "endpoint": "parsed_test_pass_180",
+   "population": "All parser-backed triplets (sensitivity)",
+   "pair": "Linux-macOS",
+   "n": 180,
+   "both": 105,
+   "a_only": 1,
+   "b_only": 1,
+   "neither": 73,
+   "rate_a": 0.5888888888888889,
+   "rate_b": 0.5888888888888889,
+   "delta": 0.0,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 1.0,
+   "dominance": 0.5,
+   "dom_lo": 0.01257911709342505,
+   "dom_hi": 0.9874208829065749,
+   "or_cond": 1.0,
+   "or_lo": 0.012739367083666617,
+   "or_hi": 78.49683531626285,
+   "p_holm": 1.0
+  },
+  {
+   "endpoint": "parsed_test_pass_180",
+   "population": "All parser-backed triplets (sensitivity)",
+   "pair": "Windows-macOS",
+   "n": 180,
+   "both": 104,
+   "a_only": 1,
+   "b_only": 2,
+   "neither": 73,
+   "rate_a": 0.5833333333333334,
+   "rate_b": 0.5888888888888889,
+   "delta": -0.005555555555555556,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 1.0,
+   "dominance": 0.3333333333333333,
+   "dom_lo": 0.008403758659612636,
+   "dom_hi": 0.9057006759497539,
+   "or_cond": 0.5,
+   "or_lo": 0.00847498034911153,
+   "or_hi": 9.604529884722862,
+   "p_holm": 1.0
+  }
+ ],
+ "reach_dir_against_windows": 137,
+ "reach_dir_for_windows": 0,
+ "reach_dir_ci": [
+  0.9734331489037167,
+  1.0
+ ],
+ "reach_any_not_windows": 72,
+ "reach_windows_not_any": 0,
+ "cohort_rep": [
+  {
+   "cohort": "PRIOR_445",
+   "pair": "Linux-Windows",
+   "Q": 64.70270270270271,
+   "pQ": 8.91223492675305e-15,
+   "n": 445,
+   "both": 153,
+   "a_only": 36,
+   "b_only": 0,
+   "neither": 256,
+   "rate_a": 0.4247191011235955,
+   "rate_b": 0.3438202247191011,
+   "delta": 0.08089887640449438,
+   "ci_lo": 0.056179775280898875,
+   "ci_hi": 0.10786516853932585,
+   "p_exact": 2.9103830456733704e-11,
+   "dominance": 1.0,
+   "dom_lo": 0.902606244085508,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 9.267598683410077,
+   "or_hi": 1e+99
+  },
+  {
+   "cohort": "PRIOR_445",
+   "pair": "Linux-macOS",
+   "Q": 64.70270270270271,
+   "pQ": 8.91223492675305e-15,
+   "n": 445,
+   "both": 185,
+   "a_only": 4,
+   "b_only": 1,
+   "neither": 255,
+   "rate_a": 0.4247191011235955,
+   "rate_b": 0.41797752808988764,
+   "delta": 0.006741573033707865,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.375,
+   "dominance": 0.8,
+   "dom_lo": 0.2835820638819105,
+   "dom_hi": 0.9949492366205319,
+   "or_cond": 4.0,
+   "or_lo": 0.39583328331853307,
+   "or_hi": 196.98987298932116
+  },
+  {
+   "cohort": "PRIOR_445",
+   "pair": "Windows-macOS",
+   "Q": 64.70270270270271,
+   "pQ": 8.91223492675305e-15,
+   "n": 445,
+   "both": 153,
+   "a_only": 0,
+   "b_only": 33,
+   "neither": 259,
+   "rate_a": 0.3438202247191011,
+   "rate_b": 0.41797752808988764,
+   "delta": -0.07415730337078652,
+   "ci_lo": -0.09893258426966291,
+   "ci_hi": -0.04943820224719101,
+   "p_exact": 2.3283064365386963e-10,
+   "dominance": 0.0,
+   "dom_lo": 0.0,
+   "dom_hi": 0.10576281007457927,
+   "or_cond": 0.0,
+   "or_lo": 0.0,
+   "or_hi": 0.1182715405555878
+  },
+  {
+   "cohort": "BULK_471",
+   "pair": "Linux-Windows",
+   "Q": 66.22857142857143,
+   "pQ": 4.1557407043936356e-15,
+   "n": 471,
+   "both": 146,
+   "a_only": 35,
+   "b_only": 0,
+   "neither": 290,
+   "rate_a": 0.3842887473460722,
+   "rate_b": 0.3099787685774947,
+   "delta": 0.07430997876857749,
+   "ci_lo": 0.050955414012738856,
+   "ci_hi": 0.09978768577494693,
+   "p_exact": 5.820766091346741e-11,
+   "dominance": 1.0,
+   "dom_lo": 0.8999675644278949,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 8.996757494514698,
+   "or_hi": 1e+99
+  },
+  {
+   "cohort": "BULK_471",
+   "pair": "Linux-macOS",
+   "Q": 66.22857142857143,
+   "pQ": 4.1557407043936356e-15,
+   "n": 471,
+   "both": 179,
+   "a_only": 2,
+   "b_only": 0,
+   "neither": 290,
+   "rate_a": 0.3842887473460722,
+   "rate_b": 0.38004246284501064,
+   "delta": 0.004246284501061571,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "p_exact": 0.5,
+   "dominance": 1.0,
+   "dom_lo": 0.15811388300841897,
+   "dom_hi": 1.0,
+   "or_cond": 1e+99,
+   "or_lo": 0.1878091107778656,
+   "or_hi": 1e+99
+  },
+  {
+   "cohort": "BULK_471",
+   "pair": "Windows-macOS",
+   "Q": 66.22857142857143,
+   "pQ": 4.1557407043936356e-15,
+   "n": 471,
+   "both": 146,
+   "a_only": 0,
+   "b_only": 33,
+   "neither": 292,
+   "rate_a": 0.3099787685774947,
+   "rate_b": 0.38004246284501064,
+   "delta": -0.07006369426751592,
+   "ci_lo": -0.09341825902335456,
+   "ci_hi": -0.04883227176220807,
+   "p_exact": 2.3283064365386963e-10,
+   "dominance": 0.0,
+   "dom_lo": 0.0,
+   "dom_hi": 0.10576281007457927,
+   "or_cond": 0.0,
+   "or_lo": 0.0,
+   "or_hi": 0.1182715405555878
+  }
+ ],
+ "patterns132": {
+  "FFF": 73,
+  "PPP": 55,
+  "PFP": 2,
+  "PPF": 1,
+  "FPP": 1
+ },
+ "agreement132": [
+  {
+   "pair": "Linux-Windows",
+   "agreement": 0.9772727272727273,
+   "kappa": 0.9537815126050421
+  },
+  {
+   "pair": "Linux-macOS",
+   "agreement": 0.9848484848484849,
+   "kappa": 0.9692451071761417
+  },
+  {
+   "pair": "Windows-macOS",
+   "agreement": 0.9772727272727273,
+   "kappa": 0.9537815126050421
+  }
+ ],
+ "fleiss132": 0.958941392985821,
+ "fleiss180": 0.96944448373909,
+ "mixed132": 4,
+ "mixed132_ci": [
+  0.011846060497606614,
+  0.07532510891926801
+ ],
+ "va132": 0.9696969696969697,
+ "va132_ci": [
+  0.9246748910807321,
+  0.9881539395023935
+ ],
+ "pass_harm": {
+  "linux": 58,
+  "windows": 57,
+  "macos": 58
+ },
+ "vs_python_p": 0.0012684209684581907,
+ "mixed180": 4,
+ "mixed180_ci": [
+  0.008674923426990527,
+  0.05573633014255083
+ ],
+ "vs_python_p180": 1.4120619014114967e-05,
+ "tiers": [
+  {
+   "tier": "T1",
+   "definition": "Parser-backed PASS/FAIL divergence (observed)",
+   "repos": 4,
+   "share": 0.004343105320304018,
+   "lo": 0.0016902060243394693,
+   "hi": 0.011113565592683073
+  },
+  {
+   "tier": "T2",
+   "definition": "Any recorded PASS/FAIL divergence (incl. recorded-only)",
+   "repos": 15,
+   "share": 0.016286644951140065,
+   "lo": 0.009894396014964951,
+   "hi": 0.026697236526948616
+  },
+  {
+   "tier": "T3",
+   "definition": "T2 or execution-level divergence (reachability differs)",
+   "repos": 86,
+   "share": 0.09337676438653637,
+   "lo": 0.07623783681927239,
+   "hi": 0.11389362532875595
+  },
+  {
+   "tier": "T4",
+   "definition": "Worst-case upper bound (T2 or any unobserved OS verdict)",
+   "repos": 636,
+   "share": 0.6905537459283387,
+   "lo": 0.6599593208230368,
+   "hi": 0.7195651875695428
+  }
+ ],
+ "reach_div_repos": 72,
+ "all_missing_repos": 550,
+ "div_rec_among_reach3": [
+  14,
+  299
+ ],
+ "div_parsed_among_parsed3": [
+  4,
+  180
+ ],
+ "nr_stage_by_os": {
+  "linux": {
+   "COMPOSER_INSTALL": 39,
+   "DATABASE_PREFLIGHT": 443,
+   "TEST_ENVIRONMENT_PREPARATION": 22,
+   "UNRECORDED": 22
+  },
+  "windows": {
+   "COMPOSER_INSTALL": 96,
+   "DATABASE_PREFLIGHT": 447,
+   "TEST_ENVIRONMENT_PREPARATION": 17,
+   "UNRECORDED": 34
+  },
+  "macos": {
+   "COMPOSER_INSTALL": 41,
+   "DATABASE_PREFLIGHT": 443,
+   "TEST_ENVIRONMENT_PREPARATION": 26,
+   "UNRECORDED": 21
+  }
+ },
+ "nr_cat_by_os": {
+  "linux": {
+   "APPLICATION_CONFIGURATION": 27,
+   "COMPOSER_FAILURE": 32,
+   "DATABASE_ENVIRONMENT_UNAVAILABLE": 9,
+   "DATABASE_FAILURE": 4,
+   "DATABASE_INFRASTRUCTURE_UNSUPPORTED": 30,
+   "DATABASE_INSPECTION_FAILED": 108,
+   "DATABASE_REQUIREMENTS_UNRESOLVED": 296,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 1,
+   "PHP_RUNTIME_UNRESOLVED": 14,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 5,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "PROTOCOL_FAILURE": 0
+  },
+  "windows": {
+   "APPLICATION_CONFIGURATION": 22,
+   "COMPOSER_FAILURE": 22,
+   "DATABASE_ENVIRONMENT_UNAVAILABLE": 9,
+   "DATABASE_FAILURE": 3,
+   "DATABASE_INFRASTRUCTURE_UNSUPPORTED": 30,
+   "DATABASE_INSPECTION_FAILED": 113,
+   "DATABASE_REQUIREMENTS_UNRESOLVED": 295,
+   "EXTENSION_MISSING": 35,
+   "FILESYSTEM_FAILURE": 0,
+   "PHP_RUNTIME_UNRESOLVED": 15,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 20,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 27,
+   "PROTOCOL_FAILURE": 3
+  },
+  "macos": {
+   "APPLICATION_CONFIGURATION": 31,
+   "COMPOSER_FAILURE": 33,
+   "DATABASE_ENVIRONMENT_UNAVAILABLE": 9,
+   "DATABASE_FAILURE": 3,
+   "DATABASE_INFRASTRUCTURE_UNSUPPORTED": 30,
+   "DATABASE_INSPECTION_FAILED": 108,
+   "DATABASE_REQUIREMENTS_UNRESOLVED": 296,
+   "EXTENSION_MISSING": 1,
+   "FILESYSTEM_FAILURE": 0,
+   "PHP_RUNTIME_UNRESOLVED": 14,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 6,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "PROTOCOL_FAILURE": 0
+  }
+ },
+ "nr_stage_total": {
+  "DATABASE_PREFLIGHT": 1333,
+  "COMPOSER_INSTALL": 176,
+  "UNRECORDED": 77,
+  "TEST_ENVIRONMENT_PREPARATION": 65
+ },
+ "nr_cat_total": {
+  "DATABASE_REQUIREMENTS_UNRESOLVED": 887,
+  "DATABASE_INSPECTION_FAILED": 329,
+  "DATABASE_INFRASTRUCTURE_UNSUPPORTED": 90,
+  "COMPOSER_FAILURE": 87,
+  "APPLICATION_CONFIGURATION": 80,
+  "PHP_RUNTIME_UNRESOLVED": 43,
+  "EXTENSION_MISSING": 36,
+  "PHP_VERSION_DEPENDENCY_MISMATCH": 31,
+  "PLATFORM_EXTENSION_UNAVAILABLE": 27,
+  "DATABASE_ENVIRONMENT_UNAVAILABLE": 27,
+  "DATABASE_FAILURE": 10,
+  "PROTOCOL_FAILURE": 3,
+  "FILESYSTEM_FAILURE": 1
+ },
+ "nr_common_same_repos": 505,
+ "nr_common_same_records": 1515,
+ "invariance": [
+  {
+   "category": "DATABASE_REQUIREMENTS_UNRESOLVED",
+   "records": 887,
+   "invariant_records": 885,
+   "invariance": 0.9977452085682075,
+   "lo": 0.9918162574071895,
+   "hi": 0.999381436926576,
+   "linux": 296,
+   "windows": 295,
+   "macos": 296
+  },
+  {
+   "category": "DATABASE_INSPECTION_FAILED",
+   "records": 329,
+   "invariant_records": 324,
+   "invariance": 0.9848024316109423,
+   "lo": 0.9649227651462102,
+   "hi": 0.9934914934929135,
+   "linux": 108,
+   "windows": 113,
+   "macos": 108
+  },
+  {
+   "category": "DATABASE_INFRASTRUCTURE_UNSUPPORTED",
+   "records": 90,
+   "invariant_records": 90,
+   "invariance": 1.0,
+   "lo": 0.9590643744356734,
+   "hi": 1.0000000000000002,
+   "linux": 30,
+   "windows": 30,
+   "macos": 30
+  },
+  {
+   "category": "COMPOSER_FAILURE",
+   "records": 87,
+   "invariant_records": 63,
+   "invariance": 0.7241379310344828,
+   "lo": 0.6222622842419965,
+   "hi": 0.8070571091968461,
+   "linux": 32,
+   "windows": 22,
+   "macos": 33
+  },
+  {
+   "category": "APPLICATION_CONFIGURATION",
+   "records": 80,
+   "invariant_records": 60,
+   "invariance": 0.75,
+   "lo": 0.6451532538076602,
+   "hi": 0.8319376814245761,
+   "linux": 27,
+   "windows": 22,
+   "macos": 31
+  },
+  {
+   "category": "PHP_RUNTIME_UNRESOLVED",
+   "records": 43,
+   "invariant_records": 42,
+   "invariance": 0.9767441860465116,
+   "lo": 0.8794100655939282,
+   "hi": 0.9958829127256662,
+   "linux": 14,
+   "windows": 15,
+   "macos": 14
+  },
+  {
+   "category": "EXTENSION_MISSING",
+   "records": 36,
+   "invariant_records": 0,
+   "invariance": 0.0,
+   "lo": 0.0,
+   "hi": 0.09641862859446367,
+   "linux": 0,
+   "windows": 35,
+   "macos": 1
+  },
+  {
+   "category": "PHP_VERSION_DEPENDENCY_MISMATCH",
+   "records": 31,
+   "invariant_records": 15,
+   "invariance": 0.4838709677419355,
+   "lo": 0.31970251562417307,
+   "hi": 0.651596045519712,
+   "linux": 5,
+   "windows": 20,
+   "macos": 6
+  },
+  {
+   "category": "DATABASE_ENVIRONMENT_UNAVAILABLE",
+   "records": 27,
+   "invariant_records": 27,
+   "invariance": 1.0,
+   "lo": 0.8754449702581328,
+   "hi": 0.9999999999999998,
+   "linux": 9,
+   "windows": 9,
+   "macos": 9
+  },
+  {
+   "category": "PLATFORM_EXTENSION_UNAVAILABLE",
+   "records": 27,
+   "invariant_records": 0,
+   "invariance": 0.0,
+   "lo": 0.0,
+   "hi": 0.12455502974186705,
+   "linux": 0,
+   "windows": 27,
+   "macos": 0
+  },
+  {
+   "category": "DATABASE_FAILURE",
+   "records": 10,
+   "invariant_records": 9,
+   "invariance": 0.9,
+   "lo": 0.5958499732047615,
+   "hi": 0.9821237869049271,
+   "linux": 4,
+   "windows": 3,
+   "macos": 3
+  },
+  {
+   "category": "PROTOCOL_FAILURE",
+   "records": 3,
+   "invariant_records": 0,
+   "invariance": 0.0,
+   "lo": 5.551115123125783e-17,
+   "hi": 0.5614970317550454,
+   "linux": 0,
+   "windows": 3,
+   "macos": 0
+  },
+  {
+   "category": "FILESYSTEM_FAILURE",
+   "records": 1,
+   "invariant_records": 0,
+   "invariance": 0.0,
+   "lo": 0.0,
+   "hi": 0.7934506856227626,
+   "linux": 1,
+   "windows": 0,
+   "macos": 0
+  }
+ ],
+ "excess": {
+  "W_minus_L": {
+   "APPLICATION_CONFIGURATION": -5,
+   "COMPOSER_FAILURE": -10,
+   "DATABASE_ENVIRONMENT_UNAVAILABLE": 0,
+   "DATABASE_FAILURE": -1,
+   "DATABASE_INFRASTRUCTURE_UNSUPPORTED": 0,
+   "DATABASE_INSPECTION_FAILED": 5,
+   "DATABASE_REQUIREMENTS_UNRESOLVED": -1,
+   "EXTENSION_MISSING": 35,
+   "FILESYSTEM_FAILURE": -1,
+   "PHP_RUNTIME_UNRESOLVED": 1,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 15,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 27,
+   "PROTOCOL_FAILURE": 3
+  },
+  "W_minus_M": {
+   "APPLICATION_CONFIGURATION": -9,
+   "COMPOSER_FAILURE": -11,
+   "DATABASE_ENVIRONMENT_UNAVAILABLE": 0,
+   "DATABASE_FAILURE": 0,
+   "DATABASE_INFRASTRUCTURE_UNSUPPORTED": 0,
+   "DATABASE_INSPECTION_FAILED": 5,
+   "DATABASE_REQUIREMENTS_UNRESOLVED": -1,
+   "EXTENSION_MISSING": 34,
+   "FILESYSTEM_FAILURE": 0,
+   "PHP_RUNTIME_UNRESOLVED": 1,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 14,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 27,
+   "PROTOCOL_FAILURE": 3
+  }
+ },
+ "attr_counts": {
+  "linux": [
+   {
+    "windows_state": "INTERRUPTED",
+    "windows_stage": "PROTOCOL",
+    "windows_category": "PROTOCOL_FAILURE",
+    "n": 2
+   },
+   {
+    "windows_state": "INTERRUPTED",
+    "windows_stage": "TEST_EXECUTION",
+    "windows_category": "EXTENSION_MISSING",
+    "n": 1
+   },
+   {
+    "windows_state": "INTERRUPTED",
+    "windows_stage": "TEST_EXECUTION",
+    "windows_category": "TEST_TIMEOUT",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "COMPOSER_FAILURE",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "EXTENSION_MISSING",
+    "n": 23
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "PHP_VERSION_DEPENDENCY_MISMATCH",
+    "n": 7
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "PLATFORM_EXTENSION_UNAVAILABLE",
+    "n": 20
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "DATABASE_PREFLIGHT",
+    "windows_category": "DATABASE_INSPECTION_FAILED",
+    "n": 2
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "TEST_ENVIRONMENT_PREPARATION",
+    "windows_category": "APPLICATION_CONFIGURATION",
+    "n": 2
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "EXTENSION_MISSING",
+    "n": 5
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PHP_RUNTIME_UNRESOLVED",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PHP_VERSION_DEPENDENCY_MISMATCH",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PLATFORM_EXTENSION_UNAVAILABLE",
+    "n": 3
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PROTOCOL_FAILURE",
+    "n": 2
+   }
+  ],
+  "macos": [
+   {
+    "windows_state": "INTERRUPTED",
+    "windows_stage": "PROTOCOL",
+    "windows_category": "PROTOCOL_FAILURE",
+    "n": 2
+   },
+   {
+    "windows_state": "INTERRUPTED",
+    "windows_stage": "TEST_EXECUTION",
+    "windows_category": "EXTENSION_MISSING",
+    "n": 1
+   },
+   {
+    "windows_state": "INTERRUPTED",
+    "windows_stage": "TEST_EXECUTION",
+    "windows_category": "TEST_TIMEOUT",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "COMPOSER_FAILURE",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "EXTENSION_MISSING",
+    "n": 21
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "PHP_VERSION_DEPENDENCY_MISMATCH",
+    "n": 6
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "COMPOSER_INSTALL",
+    "windows_category": "PLATFORM_EXTENSION_UNAVAILABLE",
+    "n": 19
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "DATABASE_PREFLIGHT",
+    "windows_category": "DATABASE_INSPECTION_FAILED",
+    "n": 2
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "EXTENSION_MISSING",
+    "n": 5
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PHP_RUNTIME_UNRESOLVED",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PHP_VERSION_DEPENDENCY_MISMATCH",
+    "n": 1
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PLATFORM_EXTENSION_UNAVAILABLE",
+    "n": 3
+   },
+   {
+    "windows_state": "NOT_RUN",
+    "windows_stage": "UNRECORDED",
+    "windows_category": "PROTOCOL_FAILURE",
+    "n": 3
+   }
+  ]
+ },
+ "attr_union": 72,
+ "attr_union_cat": {
+  "NOT_RUN|EXTENSION_MISSING": 28,
+  "NOT_RUN|PLATFORM_EXTENSION_UNAVAILABLE": 23,
+  "NOT_RUN|PHP_VERSION_DEPENDENCY_MISMATCH": 8,
+  "NOT_RUN|PROTOCOL_FAILURE": 3,
+  "NOT_RUN|APPLICATION_CONFIGURATION": 2,
+  "INTERRUPTED|PROTOCOL_FAILURE": 2,
+  "NOT_RUN|DATABASE_INSPECTION_FAILED": 2,
+  "INTERRUPTED|TEST_TIMEOUT": 1,
+  "INTERRUPTED|EXTENSION_MISSING": 1,
+  "NOT_RUN|COMPOSER_FAILURE": 1,
+  "NOT_RUN|PHP_RUNTIME_UNRESOLVED": 1
+ },
+ "attr_union_stage": {
+  "('INTERRUPTED', 'PROTOCOL')": 2,
+  "('INTERRUPTED', 'TEST_EXECUTION')": 2,
+  "('NOT_RUN', 'COMPOSER_INSTALL')": 51,
+  "('NOT_RUN', 'DATABASE_PREFLIGHT')": 2,
+  "('NOT_RUN', 'TEST_ENVIRONMENT_PREPARATION')": 2,
+  "('NOT_RUN', 'UNRECORDED')": 13
+ },
+ "cand_n": 75,
+ "cand_repos": 68,
+ "cand_os": {
+  "windows": 68,
+  "macos": 6,
+  "linux": 1
+ },
+ "cand_priority": {
+  "P3 | vs unverified recorded outcome": 35,
+  "P2 | vs parser-verified FAIL": 26,
+  "P1 | vs verified PASS": 14
+ },
+ "cand_primary": 35,
+ "cand_blocker": {
+  "HISTORICAL_EVIDENCE_NOT_AVAILABLE": 40,
+  "CONFIGURABLE_EXTENSION_MISSING": 17,
+  "WINDOWS_NATIVE_PHP_EXTENSION_CONSTRAINT": 13,
+  "DATABASE_AUDIT_FILE_MISSING": 2,
+  "REDIS_CLASS_NOT_AVAILABLE": 2,
+  "EXTERNAL_PACKAGE_DOWNLOAD_RATE_LIMIT": 1
+ },
+ "label_audit": {
+  "Corroborated": 24,
+  "Refined": 8,
+  "Contradicted": 7
+ },
+ "label_audit_n": 39,
+ "label_Corroborated_ci": [
+  0.45899061456925083,
+  0.7510862653443866
+ ],
+ "label_Contradicted_ci": [
+  0.08977265473219115,
+  0.32668045661881623
+ ],
+ "label_crosstab": {
+  "CONFIGURABLE_EXTENSION_MISSING": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 12,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 5,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 0
+  },
+  "DATABASE_AUDIT_FILE_MISSING": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 2,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 0,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 0
+  },
+  "EXTERNAL_DNS_RESOLUTION_FAILED": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 1,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 0,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 0
+  },
+  "EXTERNAL_PACKAGE_DOWNLOAD_RATE_LIMIT": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 1,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 0,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 0
+  },
+  "ICONV_TRANSLIT_UTF8_DIVERGENCE": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 0,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 1
+  },
+  "REDIS_CLASS_NOT_AVAILABLE": {
+   "APPLICATION_CONFIGURATION": 2,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 0,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 0
+  },
+  "TEST_BASENAME_WINDOWS_PATH_SEPARATOR": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 1,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 0,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 0
+  },
+  "WINDOWS_NATIVE_PHP_EXTENSION_CONSTRAINT": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 0,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 1,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 12,
+   "TEST_EXECUTION_FAILURE": 0
+  },
+  "WINDOWS_PATH_HOSTING_ZIP_TEST_FAILURES": {
+   "APPLICATION_CONFIGURATION": 0,
+   "COMPOSER_FAILURE": 0,
+   "DATABASE_INSPECTION_FAILED": 0,
+   "EXTENSION_MISSING": 1,
+   "FILESYSTEM_FAILURE": 0,
+   "INFRASTRUCTURE": 0,
+   "PHP_VERSION_DEPENDENCY_MISMATCH": 0,
+   "PLATFORM_EXTENSION_UNAVAILABLE": 0,
+   "TEST_EXECUTION_FAILURE": 0
+  }
+ },
+ "ext_share_primary": [
+  32,
+  35
+ ],
+ "ext_share_ci": [
+  0.7762072603410349,
+  0.9704176317330301
+ ],
+ "ext_freq": {
+  "exif": 16,
+  "pcntl": 14,
+  "posix": 14,
+  "sockets": 5,
+  "imagick": 2,
+  "xsl": 1
+ },
+ "native_ci": [
+  0.2316581950336571,
+  0.5366306315640468
+ ],
+ "typology": {
+  "A01_SUPPLEMENTAL_V3_3": {
+   "-/-/-": 5,
+   "-/-/R": 0,
+   "R/-/-": 0,
+   "R/-/R": 0,
+   "R/R/R": 0,
+   "All": 5
+  },
+  "BULK_471": {
+   "-/-/-": 290,
+   "-/-/R": 0,
+   "R/-/-": 2,
+   "R/-/R": 33,
+   "R/R/R": 146,
+   "All": 471
+  },
+  "PRIOR_445": {
+   "-/-/-": 255,
+   "-/-/R": 1,
+   "R/-/-": 4,
+   "R/-/R": 32,
+   "R/R/R": 153,
+   "All": 445
+  },
+  "All": {
+   "-/-/-": 550,
+   "-/-/R": 1,
+   "R/-/-": 6,
+   "R/-/R": 65,
+   "R/R/R": 299,
+   "All": 921
+  }
+ },
+ "ext_tab": {
+  "CONFIGURABLE_EXTENSION_MISSING": {
+   "exif": 14,
+   "imagick": 2,
+   "pcntl": 1,
+   "posix": 1,
+   "sockets": 3,
+   "xsl": 1
+  },
+  "WINDOWS_NATIVE_PHP_EXTENSION_CONSTRAINT": {
+   "exif": 2,
+   "imagick": 0,
+   "pcntl": 13,
+   "posix": 13,
+   "sockets": 2,
+   "xsl": 0
+  },
+  "runs": {
+   "exif": 16,
+   "imagick": 2,
+   "pcntl": 14,
+   "posix": 14,
+   "sockets": 5,
+   "xsl": 1
+  }
+ },
+ "meta_n": 909,
+ "static_pred": [
+  {
+   "predictor": "pcntl/posix (transitive)",
+   "outcome": "Windows Composer-stage halt",
+   "n_with": 81,
+   "k_with": 29,
+   "n_without": 828,
+   "k_without": 66,
+   "OR": 6.4162601563930455,
+   "OR_lo": 3.6697570088286193,
+   "OR_hi": 11.102161573322487,
+   "p_fisher": 6.913045604414288e-11
+  },
+  {
+   "predictor": "pcntl/posix (transitive)",
+   "outcome": "Linux Composer-stage halt",
+   "n_with": 81,
+   "k_with": 4,
+   "n_without": 828,
+   "k_without": 34,
+   "OR": 1.212862572374208,
+   "OR_lo": 0.30464482147553684,
+   "OR_hi": 3.533665509754986,
+   "p_fisher": 0.7682327272583731
+  },
+  {
+   "predictor": "pcntl/posix (transitive)",
+   "outcome": "macOS Composer-stage halt",
+   "n_with": 81,
+   "k_with": 4,
+   "n_without": 828,
+   "k_without": 36,
+   "OR": 1.1426806708299613,
+   "OR_lo": 0.2878492621660786,
+   "OR_hi": 3.3135145421916703,
+   "p_fisher": 0.7750254223616067
+  },
+  {
+   "predictor": "pcntl/posix (transitive)",
+   "outcome": "Windows-only verdict loss",
+   "n_with": 81,
+   "k_with": 25,
+   "n_without": 828,
+   "k_without": 46,
+   "OR": 7.5577080839354895,
+   "OR_lo": 4.134550119276016,
+   "OR_hi": 13.64198595676552,
+   "p_fisher": 6.387760202847399e-11
+  },
+  {
+   "predictor": "exif",
+   "outcome": "Windows Composer-stage halt",
+   "n_with": 67,
+   "k_with": 28,
+   "n_without": 842,
+   "k_without": 67,
+   "OR": 8.268656943471655,
+   "OR_lo": 4.597415324284009,
+   "OR_hi": 14.775201826872495,
+   "p_fisher": 1.7594722973829376e-12
+  },
+  {
+   "predictor": "exif",
+   "outcome": "Linux Composer-stage halt",
+   "n_with": 67,
+   "k_with": 3,
+   "n_without": 842,
+   "k_without": 35,
+   "OR": 1.0807083348489768,
+   "OR_lo": 0.20702993681675577,
+   "OR_hi": 3.577870150395046,
+   "p_fisher": 0.7548911368063911
+  },
+  {
+   "predictor": "exif",
+   "outcome": "macOS Composer-stage halt",
+   "n_with": 67,
+   "k_with": 3,
+   "n_without": 842,
+   "k_without": 37,
+   "OR": 1.0198257536948654,
+   "OR_lo": 0.19583642038141247,
+   "OR_hi": 3.3623593466903263,
+   "p_fisher": 1.0
+  },
+  {
+   "predictor": "exif",
+   "outcome": "Windows-only verdict loss",
+   "n_with": 67,
+   "k_with": 24,
+   "n_without": 842,
+   "k_without": 47,
+   "OR": 9.393209781015754,
+   "OR_lo": 5.014681372278026,
+   "OR_hi": 17.403741292599776,
+   "p_fisher": 4.3040075418067814e-12
+  },
+  {
+   "predictor": "sockets",
+   "outcome": "Windows Composer-stage halt",
+   "n_with": 43,
+   "k_with": 15,
+   "n_without": 866,
+   "k_without": 80,
+   "OR": 5.247025142430005,
+   "OR_lo": 2.4953205546675234,
+   "OR_hi": 10.667276899903934,
+   "p_fisher": 8.640350059197557e-06
+  },
+  {
+   "predictor": "sockets",
+   "outcome": "Linux Composer-stage halt",
+   "n_with": 43,
+   "k_with": 5,
+   "n_without": 866,
+   "k_without": 33,
+   "OR": 3.3141946172354158,
+   "OR_lo": 0.9564796352993905,
+   "OR_hi": 9.234005324610312,
+   "p_fisher": 0.02924324878555974
+  },
+  {
+   "predictor": "sockets",
+   "outcome": "macOS Composer-stage halt",
+   "n_with": 43,
+   "k_with": 5,
+   "n_without": 866,
+   "k_without": 35,
+   "OR": 3.117826385439807,
+   "OR_lo": 0.9027788988501523,
+   "OR_hi": 8.643649905825109,
+   "p_fisher": 0.03572264832914742
+  },
+  {
+   "predictor": "sockets",
+   "outcome": "Windows-only verdict loss",
+   "n_with": 43,
+   "k_with": 12,
+   "n_without": 866,
+   "k_without": 59,
+   "OR": 5.27716293702756,
+   "OR_lo": 2.342420107030042,
+   "OR_hi": 11.245395011931102,
+   "p_fisher": 4.477989108454631e-05
+  },
+  {
+   "predictor": "SQLite test database (phpunit.xml)",
+   "outcome": "DB-preflight halt on all OS",
+   "n_with": 359,
+   "k_with": 39,
+   "n_without": 550,
+   "k_without": 399,
+   "OR": 0.04632058220447865,
+   "OR_lo": 0.030728891551185016,
+   "OR_hi": 0.0683992012333679,
+   "p_fisher": 4.403041950664701e-81
+  },
+  {
+   "predictor": "SQLite test database (phpunit.xml)",
+   "outcome": "Verdict on any OS",
+   "n_with": 359,
+   "k_with": 255,
+   "n_without": 550,
+   "k_without": 110,
+   "OR": 9.776821702025243,
+   "OR_lo": 7.114992482332065,
+   "OR_hi": 13.526346879544384,
+   "p_fisher": 2.9689665322172503e-54
+  }
+ ],
+ "static_rule": [
+  {
+   "rule": "pcntl/posix",
+   "flagged_all": 81,
+   "flagged_base": 25,
+   "tp": 25,
+   "fp": 0,
+   "fn": 46,
+   "precision": 1.0,
+   "prec_lo": 0.8628148284692875,
+   "recall": 0.352112676056338,
+   "rec_lo": 0.24241226844246325,
+   "rec_hi": 0.474575040420724
+  },
+  {
+   "rule": "+ exif",
+   "flagged_all": 134,
+   "flagged_base": 44,
+   "tp": 44,
+   "fp": 0,
+   "fn": 27,
+   "precision": 1.0,
+   "prec_lo": 0.9195800602364241,
+   "recall": 0.6197183098591549,
+   "rec_lo": 0.49672070003447977,
+   "rec_hi": 0.7323964405062462
+  },
+  {
+   "rule": "+ exif + sockets",
+   "flagged_all": 154,
+   "flagged_base": 52,
+   "tp": 52,
+   "fp": 0,
+   "fn": 19,
+   "precision": 1.0,
+   "prec_lo": 0.9315177912966804,
+   "recall": 0.7323943661971831,
+   "rec_lo": 0.6140595423947748,
+   "rec_hi": 0.8305650082031526
+  }
+ ],
+ "pcntl_packages": {
+  "laravel/horizon": 74,
+  "spatie/fork": 3,
+  "soloterm/solo": 1
+ },
+ "meta_medians": {
+  "n_locked_packages": 92.0,
+  "n_test_files": 7.0,
+  "n_php_files": 143.0
+ },
+ "meta_lock_missing": 47,
+ "meta_sqlite": 359,
+ "chi2_docker_status_reach_any": 0.5589067234304694,
+ "chi2_docker_status_wloss": 0.0002227848847096868,
+ "chi2_popularity_quartile_reach_any": 7.655667594525472e-05,
+ "chi2_popularity_quartile_wloss": 0.03279082383540251,
+ "frame_strata": [
+  {
+   "variable": "docker_status",
+   "level": "Docker/Compose",
+   "repos": 368,
+   "reach_any": 153,
+   "reach_all": 109,
+   "pass3": 34,
+   "wloss": 44,
+   "trr_L": 0.41304347826086957,
+   "trr_W": 0.296195652173913,
+   "trr_M": 0.4048913043478261,
+   "gap_LW_pp": 11.684782608695654,
+   "l_only": 43,
+   "w_only": 0,
+   "median_stars": 10.0
+  },
+  {
+   "variable": "docker_status",
+   "level": "Non-Docker",
+   "repos": 553,
+   "reach_any": 218,
+   "reach_all": 190,
+   "pass3": 69,
+   "wloss": 28,
+   "trr_L": 0.39421338155515373,
+   "trr_W": 0.3435804701627486,
+   "trr_M": 0.39059674502712477,
+   "gap_LW_pp": 5.063291139240511,
+   "l_only": 28,
+   "w_only": 0,
+   "median_stars": 6.0
+  },
+  {
+   "variable": "popularity_quartile",
+   "level": "Q1_Low",
+   "repos": 244,
+   "reach_any": 123,
+   "reach_all": 110,
+   "pass3": 44,
+   "wloss": 13,
+   "trr_L": 0.5040983606557377,
+   "trr_W": 0.45081967213114754,
+   "trr_M": 0.5040983606557377,
+   "gap_LW_pp": 5.327868852459011,
+   "l_only": 13,
+   "w_only": 0,
+   "median_stars": 2.0
+  },
+  {
+   "variable": "popularity_quartile",
+   "level": "Q2_Lower_Mid",
+   "repos": 217,
+   "reach_any": 95,
+   "reach_all": 79,
+   "pass3": 27,
+   "wloss": 16,
+   "trr_L": 0.43317972350230416,
+   "trr_W": 0.3640552995391705,
+   "trr_M": 0.42857142857142855,
+   "gap_LW_pp": 6.912442396313367,
+   "l_only": 15,
+   "w_only": 0,
+   "median_stars": 5.0
+  },
+  {
+   "variable": "popularity_quartile",
+   "level": "Q3_Upper_Mid",
+   "repos": 230,
+   "reach_any": 81,
+   "reach_all": 66,
+   "pass3": 18,
+   "wloss": 15,
+   "trr_L": 0.3521739130434783,
+   "trr_W": 0.28695652173913044,
+   "trr_M": 0.3391304347826087,
+   "gap_LW_pp": 6.521739130434784,
+   "l_only": 15,
+   "w_only": 0,
+   "median_stars": 12.0
+  },
+  {
+   "variable": "popularity_quartile",
+   "level": "Q4_High",
+   "repos": 230,
+   "reach_any": 72,
+   "reach_all": 44,
+   "pass3": 14,
+   "wloss": 28,
+   "trr_L": 0.3130434782608696,
+   "trr_W": 0.19130434782608696,
+   "trr_M": 0.30869565217391304,
+   "gap_LW_pp": 12.173913043478263,
+   "l_only": 28,
+   "w_only": 0,
+   "median_stars": 154.5
+  }
+ ],
+ "docker_wloss": {
+  "table": [
+   [
+    525,
+    28
+   ],
+   [
+    324,
+    44
+   ]
+  ],
+  "OR": 2.5436108836421627,
+  "lo": 1.514693160307609,
+  "hi": 4.333619463506987,
+  "p": 0.00023098905444209284
+ },
+ "docker_flag_tab": [
+  [
+   486,
+   67
+  ],
+  [
+   281,
+   87
+  ]
+ ],
+ "docker_wloss_flag0": {
+  "table": [
+   [
+    479,
+    7
+   ],
+   [
+    268,
+    13
+   ]
+  ],
+  "p": 0.009772815254034948
+ },
+ "docker_wloss_flag1": {
+  "table": [
+   [
+    46,
+    21
+   ],
+   [
+    56,
+    31
+   ]
+  ],
+  "p": 0.6096966761496194
+ },
+ "executor_check": {
+  "PRIOR_445": {
+   "reach_any": 0.15741377816838797,
+   "wloss": 0.5620838163313938,
+   "owners": {
+    "A": 370,
+    "B": 75
+   }
+  },
+  "BULK_471": {
+   "reach_any": 0.4357011829191666,
+   "wloss": 1.0,
+   "owners": {
+    "B": 386,
+    "A": 85
+   }
+  }
+ },
+ "testscript": {
+  "table": [
+   [
+    411,
+    158
+   ],
+   [
+    139,
+    213
+   ]
+  ],
+  "OR": 3.9795337930671333,
+  "lo": 2.977857644421953,
+  "hi": 5.336011437510808,
+  "p": 1.1343656069635469e-22
+ },
+ "age_median": {
+  "reached": 1.4757015742642026,
+  "not": 3.7125256673511293,
+  "p": 2.3944762230256445e-24
+ },
+ "age_by_quartile": {
+  "Q1_Low": 1.4784394250513346,
+  "Q2_Lower_Mid": 1.8973305954825461,
+  "Q3_Upper_Mid": 3.8562628336755647,
+  "Q4_High": 5.292265571526352
+ },
+ "frame_counts": {
+  "docker": {
+   "Non-Docker": 553,
+   "Docker/Compose": 368
+  },
+  "quartile": {
+   "Q1_Low": 244,
+   "Q3_Upper_Mid": 230,
+   "Q4_High": 230,
+   "Q2_Lower_Mid": 217
+  },
+  "owner": {
+   "B": 461,
+   "A": 460
+  },
+  "stars_median_by_q": {
+   "Q1_Low": 2.0,
+   "Q2_Lower_Mid": 5.0,
+   "Q3_Upper_Mid": 12.0,
+   "Q4_High": 154.5
+  },
+  "dockerfile": 180,
+  "compose": 333,
+  "pushed_min": "2025-01-03T09:50:45Z",
+  "pushed_max": "2026-09-10T18:15:22Z",
+  "sha_manual": 2
+ },
+ "docker_by_cohort": {
+  "Docker/Compose": {
+   "A01_SUPPLEMENTAL_V3_3": 5,
+   "BULK_471": 110,
+   "PRIOR_445": 253
+  },
+  "Non-Docker": {
+   "A01_SUPPLEMENTAL_V3_3": 0,
+   "BULK_471": 361,
+   "PRIOR_445": 192
+  }
+ },
+ "popscore_rho": {
+  "stars": 0.9577528853212216,
+  "forks": 0.948689819425203,
+  "mean_rank": 0.9999999999999998,
+  "stars_forks": 0.8343816874159681
+ },
+ "quartile_balance": {
+  "chi2_p": 0.6629895479394508,
+  "evenness": 0.999379948159561
+ },
+ "diversity_misc": {
+  "distinct_stars": 209,
+  "distinct_forks": 138,
+  "stars_ge100": 146,
+  "stars_ge1000": 32,
+  "forks_ge100": 66,
+  "created_min": "2012",
+  "created_median": 2023
+ },
+ "repo_nr_dist": {
+  "0": 327,
+  "1": 62,
+  "2": 7,
+  "3": 525
+ },
+ "repo_fail_dist": {
+  "0": 672,
+  "1": 22,
+  "2": 51,
+  "3": 176
+ },
+ "nolock_allnr": [
+  47,
+  48
+ ],
+ "pairwise_sensitivity": [
+  {
+   "cohort": "ALL",
+   "pair": "Linux-Windows",
+   "n": 181,
+   "a_pass_b_fail": 2,
+   "a_fail_b_pass": 1,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "cohort": "ALL",
+   "pair": "Linux-macOS",
+   "n": 223,
+   "a_pass_b_fail": 1,
+   "a_fail_b_pass": 1,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "cohort": "ALL",
+   "pair": "Windows-macOS",
+   "n": 184,
+   "a_pass_b_fail": 1,
+   "a_fail_b_pass": 2,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "cohort": "BULK_471",
+   "pair": "Linux-Windows",
+   "n": 133,
+   "a_pass_b_fail": 2,
+   "a_fail_b_pass": 1,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "cohort": "BULK_471",
+   "pair": "Linux-macOS",
+   "n": 163,
+   "a_pass_b_fail": 1,
+   "a_fail_b_pass": 1,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "cohort": "BULK_471",
+   "pair": "Windows-macOS",
+   "n": 132,
+   "a_pass_b_fail": 1,
+   "a_fail_b_pass": 2,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  }
+ ],
+ "repair": {
+  "cases": 4,
+  "repos": 3,
+  "fixed": 3,
+  "os_specific": 3,
+  "os_specific_fixed": 2,
+  "by_layer": {
+   "Application code": 2,
+   "Test code": 1,
+   "Dependency architecture": 1
+  }
+ }
+}

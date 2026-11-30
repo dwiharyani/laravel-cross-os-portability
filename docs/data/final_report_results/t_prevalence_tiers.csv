@@ -1,0 +1,5 @@
+tier,definition,repos,share,lo,hi
+T1,Parser-backed PASS/FAIL divergence (observed),4,0.004343105320304018,0.0016902060243394693,0.011113565592683073
+T2,Any recorded PASS/FAIL divergence (incl. recorded-only),15,0.016286644951140065,0.009894396014964951,0.026697236526948616
+T3,T2 or execution-level divergence (reachability differs),86,0.09337676438653637,0.07623783681927239,0.11389362532875595
+T4,Worst-case upper bound (T2 or any unobserved OS verdict),636,0.6905537459283387,0.6599593208230368,0.7195651875695428

@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#332b36" />
   <meta name="description" content="Interactive research explorer for 921 Laravel repositories tested on Linux, Windows, and macOS." />
-  <title>Laravel Cross-OS | Evidence Atlas</title>
+  <title>Laravel Cross-OS | SWE 539 Final Report & Evidence Atlas</title>
   <link rel="stylesheet" href="assets/styles.css" />
   <link rel="stylesheet" href="assets/expanded.css" />
   <link rel="stylesheet" href="assets/software-metrics.css" />
+  <link rel="stylesheet" href="assets/final-report.css" />
 </head>
 <body>
 <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -33,11 +34,11 @@
   <section class="section overview-section" id="overview">
     <div class="hero">
       <div class="hero-text">
-        <div class="eyebrow"><span class="eyebrow-line"></span> AN INTERACTIVE RESEARCH EXPLORER <span class="issue-no">SOFTWARE METRICS / RESEARCH EDITION</span></div>
+        <div class="eyebrow"><span class="eyebrow-line"></span> SWE 539 · SOFTWARE METRICS <span class="issue-no">FINAL REPORT / INTERACTIVE RESEARCH ATLAS</span></div>
         <h1>Cross-OS Portability<br><em>of Laravel Applications</em></h1>
         <p>Discover the research pipeline, sampling characteristics, issue mechanisms and LLM-assisted findings for <strong>921 Laravel applications</strong> on Linux, Windows, and macOS. From installation barriers to the reproducibility of test verdicts—without conflating <i>NOT_RUN</i> with <i>FAIL</i>.</p>
         <div class="hero-actions"><a class="primary-btn" href="#software-metrics">Explore software metrics <svg><use href="#i-arrow"/></svg></a><button type="button" class="ghost-btn" data-modal="study">About the study <svg><use href="#i-info"/></svg></button></div>
-        <div class="hero-authors">Dwi Haryani · Dimah Mehdawi <span> / </span> King Fahd University of Petroleum and Minerals</div>
+        <div class="fr-hero-links"><a href="SWE539_Final_Report_Laravel_Cross_OS.pdf" target="_blank" rel="noopener">Final report PDF ↗</a><a href="https://github.com/dwiharyani/laravel-cross-os-portability" target="_blank" rel="noopener">GitHub repository ↗</a><a href="#final-report">Explore final findings ↓</a><a href="#downloads">Download data &amp; results ↓</a></div><div class="hero-authors">Dwi Haryani · Dimah Mehdawi <span> / </span> King Fahd University of Petroleum and Minerals</div>
       </div>
       <div class="hero-art" aria-label="Visual representation of three connected operating systems">
         <div class="art-grid"></div><div class="art-orbit art-orbit-one"></div><div class="art-orbit art-orbit-two"></div><div class="art-center"><span>921</span><small>FROZEN<br>REVISIONS</small></div>
@@ -55,6 +56,93 @@
     </div>
     <div class="narrative-line"><span class="narrative-kicker">THE CENTRAL FINDING</span><p>The Windows gap emerges primarily <strong>before tests can reach a verdict</strong>, rather than among fully executed tests. See how the conclusion changes with the strength of evidence.</p><a href="#evidence">Explore evidence <svg><use href="#i-arrow"/></svg></a></div>
   </section>
+
+<!-- FINAL REPORT / VERIFIED FIGURES FROM THE REVIEWED MANUSCRIPT ZIP -->
+  <section class="section fr-section" id="final-report" aria-labelledby="frTitle">
+    <div class="section-heading"><div><div class="overline">FINAL REPORT / SWE 539: SOFTWARE METRICS</div><h2 id="frTitle">Research findings <i>from the final report.</i></h2><p>A manuscript-aligned companion to the 921-repository Laravel cross-OS study. All figures below are taken from the analytical tables bundled with the final report; the original six-state evidence and interactive repository explorer remain available.</p></div><div class="fr-heading-links"><a href="SWE539_Final_Report_Laravel_Cross_OS.pdf" target="_blank" rel="noopener">Read the final report (PDF) ↗</a><a href="https://github.com/dwiharyani/laravel-cross-os-portability" target="_blank" rel="noopener">GitHub replication package ↗</a></div></div>
+    <div class="fr-questions">
+      <a href="#evidence"><span>RQ1 · PREVALENCE</span><strong>How often do outcomes differ?</strong><small>Evidence tiers T1–T4; one count per repository</small></a>
+      <a href="#barriers"><span>RQ2 · STAGE LOCALISATION</span><strong>Where does the difference appear?</strong><small>Composer installation, verdict reachability, verdict agreement</small></a>
+      <a href="#issue-taxonomy"><span>RQ3 · MECHANISMS</span><strong>What causes the observed barriers?</strong><small>Primary-log audit, platform requirements, test code, and LLM cases</small></a>
+    </div>
+    <div class="fr-top-cards">
+      <div class="fr-card"><span>RECORDED VERDICTS</span><strong>1,034 <small>/ 2,763</small></strong><p>37.42% of execution records reached PASS or FAIL; 1,651 NOT_RUN and 78 INTERRUPTED are separate states.</p></div>
+      <div class="fr-card"><span>STRICT DIFFERENCE · T1</span><strong>4 <small>/ 921</small></strong><p>0.43% of repositories had parser-backed conflicting PASS and FAIL verdicts across OS.</p></div>
+      <div class="fr-card"><span>EXECUTION DIFFERENCE · T3</span><strong>86 <small>/ 921</small></strong><p>9.34% under the broader observed definition, including whether an OS can reach any test verdict.</p></div>
+      <div class="fr-card"><span>THREE-OS VERDICT AGREEMENT</span><strong>96.97<small>%</small></strong><p>128 of 132 harmonized parser-backed triplets had the same PASS or FAIL. This is <b>not</b> a success rate.</p></div>
+    </div>
+    <div class="fr-pair">
+      <div class="panel fr-chart-panel"><div class="panel-head"><div><span class="panel-index">RQ2 / SELECT MATCHED ENDPOINT</span><h3>Compare all three operating systems</h3></div><label class="fr-selector"><span>Endpoint</span><select id="frEndpoint"><option value="composer_full">Full Composer installation</option><option value="composer_diag">Composer diagnostic installation</option><option value="verdict">Reached a recorded test verdict</option><option value="parsed_pass">Verified PASS in harmonized triplets</option></select></label></div><div class="fr-chart" id="frChart" aria-live="polite"></div><p class="micro-note" id="frEndpointNote"></p></div>
+      <div class="panel fr-chart-panel"><div class="panel-head"><div><span class="panel-index">RQ2 / CONSISTENCY IS NOT SUCCESS</span><h3>128 matching results, 4 mixed</h3></div><span class="small-tag">n = 132</span></div><div class="fr-agreement"><strong>96.97%</strong><p>Among repositories with parsed verdicts on all three OS</p><div class="fr-agreement-bar" aria-label="55 all pass, 73 all fail, 4 mixed"><span class="fr-ok" style="flex:55"></span><span class="fr-fail" style="flex:73"></span><span class="fr-mix" style="flex:4"></span></div><div class="fr-legend"><div><b>55</b><span>PASS on all OS</span></div><div><b>73</b><span>FAIL on all OS</span></div><div><b>4</b><span>Mixed PASS/FAIL</span></div></div></div><div class="micro-note">These four mixed cases are the same four repositories counted in RQ1 Tier 1. The denominator here is 132; T1 prevalence uses all 921.</div></div>
+    </div>
+    <div class="panel fr-data-panel"><div class="panel-head"><div><span class="panel-index">SAMPLE DESCRIPTION / REPORTED STATISTICS</span><h3>Descriptive characteristics of all 921 repositories</h3></div><span class="small-tag">MEDIAN / Q1–Q3</span></div><div class="fr-table-scroll"><table class="fr-table"><thead><tr><th>Repository characteristic</th><th>Median</th><th>Q1–Q3 (IQR)</th><th>Coverage</th></tr></thead><tbody id="frDescriptives"></tbody></table></div><p class="micro-note">From <code>results/t_repo_level.csv</code> in the reviewed manuscript ZIP. Repository size is a GitHub metadata measure and is not source lines of code.</p></div>
+    <div class="fr-pair">
+      <div class="panel fr-runner-panel"><div class="panel-head"><div><span class="panel-index">EXPERIMENTAL SETUP</span><h3>Runner and software provenance</h3></div></div><div class="fr-table-scroll"><table class="fr-table"><thead><tr><th>Operating system</th><th>GitHub Actions runner label</th><th>Nominal architecture</th></tr></thead><tbody><tr><td>Linux</td><td><code>ubuntu-22.04</code></td><td>x64</td></tr><tr><td>Windows</td><td><code>windows-2022</code></td><td>x64</td></tr><tr><td>macOS</td><td><code>macos-15</code></td><td>ARM64 (Apple Silicon)</td></tr></tbody></table></div><p class="micro-note">Harmonized v3.3 workflow: Python 3.11, <code>shivammathur/setup-php@v2</code>, repository-compatible PHP, Composer v2, database preflight, 55-minute job timeout, at most 6 parallel jobs, and <code>fail-fast: false</code>. PHPUnit/Pest and PHP/Composer patch versions can vary. Historical-cohort provenance is less complete. Hardware specifications depend on GitHub runner allocation; macOS comparisons also mix CPU architecture.</p></div>
+      <div class="panel fr-audit-panel"><div class="panel-head"><div><span class="panel-index">RQ3 / LOG-BASED MECHANISM EVIDENCE</span><h3>Findings and evidence boundaries</h3></div></div><div class="fr-audit-grid"><div><strong>75</strong><span>Differential NOT_RUN records reviewed (68 repositories)</span></div><div><strong>32/35</strong><span>Audited Windows-specific barriers associated with extension availability</span></div><div><strong>52/71</strong><span>Windows-only verdict losses flagged by exploratory combined lock-file rule (0 false positives in sample)</span></div><div><strong>7/39</strong><span>Automatic failure labels contradicted by primary logs</span></div></div><p class="micro-note">Audits and same-sample static predictions are <b>selected observational evidence</b>, not population-level causal estimates or externally validated classifiers.</p></div>
+    </div>
+    <div class="panel fr-data-panel"><div class="panel-head"><div><span class="panel-index">CASE EVIDENCE / REPORTED LLM RESULTS</span><h3>Three repositories, four investigated findings</h3></div><span class="small-tag">MANUSCRIPT · TABLE 16</span></div><div class="fr-case-grid" id="frCaseGrid"></div><p class="micro-note">Two repositories (B-061 and B-343) had reported local repairs; one architecture-level platform barrier (A-057) remained unresolved. The manuscript does not establish a complete three-OS re-execution of every repaired revision.</p></div>
+    <section class="panel fr-data-panel fr-download-panel" id="downloads" aria-labelledby="frDownloadsTitle">
+ <div class="panel-head"><div><span class="panel-index">REPRODUCIBILITY PACKAGE / ORIGINAL LATEX FOLDERS</span><h3 id="frDownloadsTitle">Download complete research data and results</h3></div><span class="small-tag">9 DATA + 31 RESULTS</span></div>
+ <p class="fr-links-desc">All <code>data/</code> and <code>results/</code> files are copied <strong>unchanged</strong> from the final LaTeX project. Download either folder separately or both together. Every original CSV and <code>numbers.json</code> is also available individually.</p>
+ <div class="fr-download-tiles" aria-label="Download complete research folders">
+  <a class="fr-download-tile" href="downloads/SWE539_Laravel_CrossOS_Data_9_Files.zip" download>
+   <span class="fr-dl-eyebrow">INPUT DATA / 9 FILES</span><strong>Download data/</strong><small>Execution records, sampling frame, static metadata, audits and case evidence</small><span class="fr-dl-meta">ZIP · 241 KB &nbsp; ↓</span>
+  </a>
+  <a class="fr-download-tile" href="downloads/SWE539_Laravel_CrossOS_Results_31_Files.zip" download>
+   <span class="fr-dl-eyebrow">ANALYSIS OUTPUT / 31 FILES</span><strong>Download results/</strong><small>30 manuscript analysis tables (CSV) + the complete numbers.json</small><span class="fr-dl-meta">ZIP · 51 KB &nbsp; ↓</span>
+  </a>
+  <a class="fr-download-tile fr-download-tile-primary" href="downloads/SWE539_Laravel_CrossOS_Data_and_Results_40_Files.zip" download>
+   <span class="fr-dl-eyebrow">COMPLETE REPLICATION DATA / 40 FILES</span><strong>Download both folders</strong><small>Original directory structure: data/ and results/, together in one archive</small><span class="fr-dl-meta">ZIP · 292 KB &nbsp; ↓</span>
+  </a>
+ </div>
+ <div class="fr-dl-browser" aria-label="Browse individual data files">
+  <details><summary>Browse data/ files <span>9 CSV files</span></summary><ul class="fr-file-list"><li><a href="downloads/data/composer_evidence_2763.csv" download>composer_evidence_2763.csv</a><span>122.0 KB</span></li>
+<li><a href="downloads/data/differential_notrun_75.csv" download>differential_notrun_75.csv</a><span>40.1 KB</span></li>
+<li><a href="downloads/data/divergence_cases_4.csv" download>divergence_cases_4.csv</a><span>2.9 KB</span></li>
+<li><a href="downloads/data/execution_matrix_sample.csv" download>execution_matrix_sample.csv</a><span>27.7 KB</span></li>
+<li><a href="downloads/data/llm_repair_cases.csv" download>llm_repair_cases.csv</a><span>1.5 KB</span></li>
+<li><a href="downloads/data/os_records_2763.csv" download>os_records_2763.csv</a><span>742.5 KB</span></li>
+<li><a href="downloads/data/qc_warnings_16.csv" download>qc_warnings_16.csv</a><span>4.4 KB</span></li>
+<li><a href="downloads/data/repo_static_metadata_921.csv" download>repo_static_metadata_921.csv</a><span>525.6 KB</span></li>
+<li><a href="downloads/data/sampling_frame_921.csv" download>sampling_frame_921.csv</a><span>319.1 KB</span></li></ul></details>
+  <details><summary>Browse results/ files <span>30 CSV + 1 JSON</span></summary><ul class="fr-file-list"><li><a href="downloads/results/numbers.json" download>numbers.json</a><span>49.8 KB</span></li>
+<li><a href="downloads/results/t_architectural_loci.csv" download>t_architectural_loci.csv</a><span>0.3 KB</span></li>
+<li><a href="downloads/results/t_characteristics_by_laravel.csv" download>t_characteristics_by_laravel.csv</a><span>0.4 KB</span></li>
+<li><a href="downloads/results/t_cohort_replication.csv" download>t_cohort_replication.csv</a><span>1.6 KB</span></li>
+<li><a href="downloads/results/t_directional_dominance.csv" download>t_directional_dominance.csv</a><span>1.3 KB</span></li>
+<li><a href="downloads/results/t_diversity.csv" download>t_diversity.csv</a><span>0.7 KB</span></li>
+<li><a href="downloads/results/t_eligibility.csv" download>t_eligibility.csv</a><span>0.4 KB</span></li>
+<li><a href="downloads/results/t_extension_mentions.csv" download>t_extension_mentions.csv</a><span>0.2 KB</span></li>
+<li><a href="downloads/results/t_frame_strata.csv" download>t_frame_strata.csv</a><span>0.9 KB</span></li>
+<li><a href="downloads/results/t_label_audit.csv" download>t_label_audit.csv</a><span>4.1 KB</span></li>
+<li><a href="downloads/results/t_llm_repair.csv" download>t_llm_repair.csv</a><span>1.5 KB</span></li>
+<li><a href="downloads/results/t_matched_attribution.csv" download>t_matched_attribution.csv</a><span>11.2 KB</span></li>
+<li><a href="downloads/results/t_notrun_category_by_os.csv" download>t_notrun_category_by_os.csv</a><span>0.4 KB</span></li>
+<li><a href="downloads/results/t_notrun_os_invariance.csv" download>t_notrun_os_invariance.csv</a><span>1.1 KB</span></li>
+<li><a href="downloads/results/t_notrun_stage_by_os.csv" download>t_notrun_stage_by_os.csv</a><span>0.1 KB</span></li>
+<li><a href="downloads/results/t_notrun_stage_share.csv" download>t_notrun_stage_share.csv</a><span>0.2 KB</span></li>
+<li><a href="downloads/results/t_omnibus.csv" download>t_omnibus.csv</a><span>0.7 KB</span></li>
+<li><a href="downloads/results/t_outcomes_by_cohort_compact.csv" download>t_outcomes_by_cohort_compact.csv</a><span>1.6 KB</span></li>
+<li><a href="downloads/results/t_outcomes_by_os_cohort.csv" download>t_outcomes_by_os_cohort.csv</a><span>2.2 KB</span></li>
+<li><a href="downloads/results/t_paired_endpoints.csv" download>t_paired_endpoints.csv</a><span>4.9 KB</span></li>
+<li><a href="downloads/results/t_pairwise_available_case.csv" download>t_pairwise_available_case.csv</a><span>0.3 KB</span></li>
+<li><a href="downloads/results/t_prevalence_tiers.csv" download>t_prevalence_tiers.csv</a><span>0.5 KB</span></li>
+<li><a href="downloads/results/t_reachability_typology.csv" download>t_reachability_typology.csv</a><span>0.2 KB</span></li>
+<li><a href="downloads/results/t_repo_bivariate.csv" download>t_repo_bivariate.csv</a><span>1.3 KB</span></li>
+<li><a href="downloads/results/t_repo_level.csv" download>t_repo_level.csv</a><span>89.6 KB</span></li>
+<li><a href="downloads/results/t_repo_models.csv" download>t_repo_models.csv</a><span>5.7 KB</span></li>
+<li><a href="downloads/results/t_six_state_transitions.csv" download>t_six_state_transitions.csv</a><span>4.3 KB</span></li>
+<li><a href="downloads/results/t_stage_decomposition.csv" download>t_stage_decomposition.csv</a><span>1.5 KB</span></li>
+<li><a href="downloads/results/t_static_predictors.csv" download>t_static_predictors.csv</a><span>1.9 KB</span></li>
+<li><a href="downloads/results/t_static_rule.csv" download>t_static_rule.csv</a><span>0.4 KB</span></li>
+<li><a href="downloads/results/t_windows_excess_by_category.csv" download>t_windows_excess_by_category.csv</a><span>0.4 KB</span></li></ul></details>
+ </div>
+ <p class="micro-note">Source: <code>Laravel_CrossOS_SWE539_Final_Report_LaTeX_Updated.zip</code>. File-level SHA-256 hashes and archive contents are provided in <a href="downloads/manifest.json" target="_blank" rel="noopener">download manifest (JSON)</a>. Outcomes are observational; <code>NOT_RUN</code> is not a test failure and T4 is an uncertainty bound.</p>
+ <div class="fr-download-links"><a href="SWE539_Final_Report_Laravel_Cross_OS.pdf" target="_blank" rel="noopener">Read final report (PDF) ↗</a><a href="https://github.com/dwiharyani/laravel-cross-os-portability" target="_blank" rel="noopener">View GitHub repository ↗</a></div>
+</section>
+    <div class="fr-boundary">These findings are <strong>observational and evidence-tiered</strong>. T4 (636/921; 69.06%) is a worst-case upper bound on unobserved verdict differences, <strong>not 636 confirmed bugs</strong>. The project is exploratory: statistical comparisons quantify magnitude and uncertainty; they do not isolate a causal OS-kernel effect.</div>
+  </section>
+  <!-- END FINAL REPORT -->
 
   <!-- EXPANDED: INTERACTIVE RESEARCH DESIGN -->
   <section class="section expanded-section" id="study-design">
@@ -97,7 +185,7 @@
    </div>
    <div class="two-col sample-pair">
     <div class="panel"><div class="panel-head"><div><span class="panel-index">FIGURE · POPULARITY DISTRIBUTION</span><h3>Stars, forks and OS gap</h3></div><div class="segmented ext-segmented" id="popularityMetric"><button type="button" class="selected" data-pop="stars">Stars</button><button type="button" data-pop="forks">Forks</button><button type="button" data-pop="gap">L–W gap</button></div></div><div class="pop-chart" id="popularityChart"></div><div class="micro-note" id="popularityNote"></div></div>
-    <div class="panel"><div class="panel-head"><div><span class="panel-index">CROSS-OS SAMPLE</span><h3>Docker and no-Docker outcomes</h3></div><span class="small-tag">Manuscript Table 20</span></div><div id="dockerComparison" class="docker-comparison"></div><div class="micro-note">The larger Windows deficit among containerized projects is descriptive, not proof that Docker itself causes portability issues.</div></div>
+    <div class="panel"><div class="panel-head"><div><span class="panel-index">CROSS-OS SAMPLE</span><h3>Docker and no-Docker outcomes</h3></div><span class="small-tag">Final report Table 15</span></div><div id="dockerComparison" class="docker-comparison"></div><div class="micro-note">The larger Windows deficit among containerized projects is descriptive, not proof that Docker itself causes portability issues.</div></div>
    </div>
    <div class="two-col sample-pair">
     <div class="panel"><div class="panel-head"><div><span class="panel-index">DATA COLLECTION WAVES</span><h3>Evidence-richness cohorts</h3></div></div><div id="cohortChart" class="cohort-list"></div><div class="panel-foot">445 historical, 471 harmonized, and five supplemental repositories. Cohorts carry different evidence quality.</div></div>
@@ -108,7 +196,7 @@
 
   <!-- MANUSCRIPT-GROUNDED SOFTWARE METRICS FRAMEWORK -->
   <section class="section" id="software-metrics">
-    <div class="section-heading"><div><div class="overline">03 / SOFTWARE METRICS &amp; MEASUREMENT FRAMEWORK</div><h2>What exactly <i>did we measure?</i></h2><p>Software metrics are the core of this experiment. Explore the actual metrics, definitions, formulas, denominators, results and repository attributes used in the manuscript—not generic code-quality measures the study never calculated.</p></div><span class="small-tag emphasis">TABLE 4 · TABLE 21 · FIGURE 8</span></div>
+    <div class="section-heading"><div><div class="overline">03 / SOFTWARE METRICS &amp; MEASUREMENT FRAMEWORK</div><h2>What exactly <i>did we measure?</i></h2><p>Software metrics are the core of this experiment. Explore the actual metrics, definitions, formulas, denominators, results and repository attributes used in the manuscript—not generic code-quality measures the study never calculated.</p></div><span class="small-tag emphasis">FINAL REPORT · TABLE 7 · FIGURE 3</span></div>
     <div class="sm-scope-intro">
       <div class="sm-scope-box"><div class="overline">THE MEASUREMENT FRAMEWORK</div><h3>Three families of software metrics</h3><p><b>Execution and evidence:</b> was a test verdict reached, how trustworthy was it, and was it a verified PASS? <b>Repository characteristics:</b> do popularity, project age, dependencies, test setup and container files correlate with outcomes? <b>Comparative inference:</b> how large and consistent are matched differences across operating systems?</p></div>
       <div class="sm-scope-pillbox"><strong>Important distinction</strong><span>This is an empirical <b>software portability and executability measurement study</b>. The manuscript does <b>not</b> report measured LOC, cyclomatic complexity, coupling, cohesion, or CK metrics. Repository size in MB is not the same as LOC.</span><button type="button" id="smStudyScope">Why these metrics, not generic code-quality scores? ↗</button></div>
@@ -212,7 +300,7 @@ COMPARISONS</div></div>
 
   <!-- EXPANDED: REPORTED LLM RESULTS -->
   <section class="section expanded-section" id="llm-results">
-   <div class="section-heading"><div><div class="overline">10 / LLM-ASSISTED REPAIR IN THE MANUSCRIPT</div><h2>From divergent tests <i>to targeted repair.</i></h2><p>The manuscript’s actual Claude-assisted analysis: three selected repositories, four investigated findings, three local fixes, and one architectural constraint.</p></div><span class="small-tag emphasis">TABLE 22 · PP. 20–21</span></div>
+   <div class="section-heading"><div><div class="overline">10 / LLM-ASSISTED REPAIR IN THE MANUSCRIPT</div><h2>From divergent tests <i>to targeted repair.</i></h2><p>The manuscript’s actual Claude-assisted analysis: three selected repositories, four investigated findings, three local fixes, and one architectural constraint.</p></div><span class="small-tag emphasis">FINAL REPORT · TABLE 16</span></div>
    <div class="llm-lead-panel"><div class="llm-lead-left"><span>THE REPORTED EXPERIMENT</span><h3>What did the LLM fix?</h3><p>Claude reviewed primary logs and frozen repositories, localized root causes, and produced small source or test changes. Select a case to follow the finding and reported outcome.</p><div class="llm-glance"><div><b>3</b><small>repositories</small></div><div><b>4</b><small>findings</small></div><div><b>3</b><small>local fixes</small></div><div><b>1</b><small>architectural barrier</small></div></div></div><div class="llm-lead-right"><div class="llm-ring" aria-label="Three of four investigated findings had local fixes"><strong>3<small>/4</small></strong><span>LOCAL FIXES</span></div><div class="llm-ring-caption">Descriptive outcomes among purposively selected cases—<strong>not</strong> a population success rate or a three-runner validation result.</div></div></div>
    <div class="llm-case-select" id="llmCaseSelect"></div><div class="llm-case-detail panel" id="llmCaseDetail" aria-live="polite"></div>
    <div class="llm-evidence-note"><span class="evidence-note-icon">!</span><p><strong>Validation boundary.</strong> According to the manuscript, the local fixes and regression tests were reported, but repaired revisions were <strong>not re-executed through the full three-runner protocol</strong>. The separate GPT/Claude/Gemini B-032 E2 prompt experiment is <strong>not</strong> used to claim these manuscript results.</p></div>
@@ -226,8 +314,8 @@ COMPARISONS</div></div>
   <section class="section" id="method">
    <div class="section-heading"><div><div class="overline">12 / TRANSPARENCY & REPRODUCIBILITY</div><h2>Read the <i>evidence carefully.</i></h2><p>Each visualization provides its denominator, evidence scope, and interpretation limits consistent with the manuscript.</p></div></div>
    <div class="method-grid"><div class="method-card"><span>01</span><h3>Matched design</h3><p>Each project uses a single frozen commit with observations on Linux, Windows, and macOS. Every run records its outcome and evidence.</p></div><div class="method-card"><span>02</span><h3>Six outcome states</h3><p>PASS_VERIFIED, PASS_UNVERIFIED, FAIL_PARSED, FAIL_RECORDED, NOT_RUN, and INTERRUPTED are kept separate.</p></div><div class="method-card"><span>03</span><h3>Tiered inference</h3><p>Observed differences, parser-backed verdicts, and causal explanations have different evidential strengths. T4 is a bound, not the number of confirmed issues.</p></div><div class="method-card"><span>04</span><h3>Selective adjudication</h3><p>Audits of 75 differential NOT_RUN records and four verdict divergences cannot be generalized into a population-wide root-cause prevalence.</p></div></div>
-   <div class="source-panel"><div class="source-heading"><div><span class="panel-index">RESEARCH ARTIFACTS</span><h3>Sources behind this explorer</h3></div><div class="source-version">DATA FREEZE / STAGE 4</div></div><div class="source-rows"><button type="button" id="downloadAll"><span class="source-icon">CSV</span><span><strong>Repository-level evidence</strong><small>921 frozen projects · three OS statuses · original failure categories</small></span><svg><use href="#i-download"/></svg></button><a href="https://github.com/dwiharyani/laravel-cross-os-portability/tree/main/data/final" target="_blank" rel="noopener"><span class="source-icon">GIT</span><span><strong>Research data & statistical workbook</strong><small>GitHub repository, final analytical artifacts</small></span><svg><use href="#i-external"/></svg></a></div></div>
-   <footer class="main-footer"><div><span class="footer-logo">L<span>.</span>OS</span><span>Evidence speaks louder than assumptions.</span></div><div><span>Interactive companion to a research manuscript</span><a href="#top">Back to top ↑</a></div></footer>
+   <div class="source-panel"><div class="source-heading"><div><span class="panel-index">RESEARCH ARTIFACTS</span><h3>Sources behind this explorer</h3></div><div class="source-version">DATA FREEZE / STAGE 4</div></div><div class="source-rows"><a href="SWE539_Final_Report_Laravel_Cross_OS.pdf" target="_blank" rel="noopener"><span class="source-icon">PDF</span><span><strong>Final Report · SWE 539: Software Metrics</strong><small>Reviewed final manuscript with linked website and GitHub replication package</small></span><svg><use href="#i-external"/></svg></a><a href="downloads/SWE539_Laravel_CrossOS_Data_9_Files.zip" download><span class="source-icon">ZIP</span><span><strong>Complete data/ folder</strong><small>9 original input and evidence CSVs from final LaTeX project</small></span><svg><use href="#i-download"/></svg></a><a href="downloads/SWE539_Laravel_CrossOS_Results_31_Files.zip" download><span class="source-icon">ZIP</span><span><strong>Complete results/ folder</strong><small>30 analysis CSVs and numbers.json, unchanged from final manuscript</small></span><svg><use href="#i-download"/></svg></a><button type="button" id="downloadAll"><span class="source-icon">CSV</span><span><strong>Repository-level evidence</strong><small>921 frozen projects · three OS statuses · original failure categories</small></span><svg><use href="#i-download"/></svg></button><a href="https://github.com/dwiharyani/laravel-cross-os-portability/tree/main/data/final" target="_blank" rel="noopener"><span class="source-icon">GIT</span><span><strong>Research data & statistical workbook</strong><small>GitHub repository, final analytical artifacts</small></span><svg><use href="#i-external"/></svg></a></div></div>
+   <footer class="main-footer"><div><span class="footer-logo">L<span>.</span>OS</span><span>Evidence speaks louder than assumptions.</span></div><div><span>Final Report · SWE 539: Software Metrics · Dwi Haryani &amp; Dimah Mehdawi</span><a href="#top">Back to top ↑</a></div></footer>
   </section>
  </main>
 </div>
@@ -238,6 +326,8 @@ COMPARISONS</div></div>
   <div class="methodology-lightbox-canvas"><img src="assets/methodology-figure.png" alt="Complete methodology flowchart from repository selection to evidence and root-cause analysis" /></div>
   <p>Scroll horizontally to inspect the full figure. Press Esc or Close to return to the dashboard.</p>
 </dialog>
+<script src="data/final_report_data.js"></script>
+<script src="assets/final-report.js"></script>
 <script src="data/repositories.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/expanded.js"></script>

@@ -1,0 +1,7 @@
+cohort,pair,n,a_pass_b_fail,a_fail_b_pass,p_exact,p_holm
+ALL,Linux-Windows,181,2,1,1.0,1.0
+ALL,Linux-macOS,223,1,1,1.0,1.0
+ALL,Windows-macOS,184,1,2,1.0,1.0
+BULK_471,Linux-Windows,133,2,1,1.0,1.0
+BULK_471,Linux-macOS,163,1,1,1.0,1.0
+BULK_471,Windows-macOS,132,1,2,1.0,1.0
