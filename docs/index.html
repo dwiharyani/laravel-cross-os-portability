@@ -161,7 +161,37 @@
      </button>
      <figcaption>Manuscript methodology, reproduced from the supplied image. <strong>NOT_RUN (1,651)</strong> and <strong>INTERRUPTED (78)</strong> are never counted as failed tests. On smaller screens, swipe horizontally or enlarge the figure.</figcaption>
    </figure>
-  </section>
+  
+<!-- Insert inside the existing Study Design section. Uses inherited typography and colors. -->
+<section id="experimental-environment" aria-labelledby="environment-title" class="exp-env">
+<style>
+.exp-env{margin:2rem 0;line-height:1.6}.exp-env h3{margin:1.4rem 0 .6rem}.exp-env .env-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem}.exp-env .env-card,.exp-env details{border:1px solid #94a3b866;border-radius:12px;padding:1rem}.exp-env .env-card h3{margin:0}.exp-env .env-card strong{display:block;font-size:1.2rem}.exp-env .env-table{overflow-x:auto}.exp-env table{width:100%;border-collapse:collapse;font-size:.92rem}.exp-env th,.exp-env td{text-align:left;padding:.65rem;border-bottom:1px solid #94a3b844;vertical-align:top}.exp-env th{font-weight:650}.exp-env details{margin:.8rem 0}.exp-env summary{cursor:pointer;font-weight:600}.exp-env .env-note{border-left:3px solid #7792ad;padding:.4rem 1rem;margin:1rem 0}.exp-env code{overflow-wrap:anywhere}
+</style>
+<h2 id="environment-title">Experimental Environment</h2>
+<p>We evaluated 921 Laravel repositories across three GitHub-hosted runner environments, yielding 2,763 repository–OS records and 921 matched triplets. The comparison uses a frozen repository revision and a standardized execution protocol within each matched triplet.</p>
+<div class="env-grid">
+<div class="env-card"><h3>Linux</h3><strong>Ubuntu 22.04 LTS</strong><code>ubuntu-22.04</code><p>x64 · 4 vCPU · 16 GB RAM*</p></div>
+<div class="env-card"><h3>Windows</h3><strong>Windows Server 2022</strong><code>windows-2022</code><p>x64 · 4 vCPU · 16 GB RAM*</p></div>
+<div class="env-card"><h3>macOS</h3><strong>macOS 15 Sequoia</strong><code>macos-15</code><p>ARM64 (M1) · 3 vCPU · 7 GB RAM*</p></div>
+</div>
+<p><small>*Nominal standard-runner specifications for public workflow repositories, not per-job hardware measurements. See the table below for private workflow allocations.</small></p>
+<details open><summary>Hardware and runner specifications</summary><div class="env-table"><table><thead><tr><th>Specification</th><th>Linux</th><th>Windows</th><th>macOS</th></tr></thead><tbody>
+<tr><th>Runner label</th><td><code>ubuntu-22.04</code></td><td><code>windows-2022</code></td><td><code>macos-15</code></td></tr>
+<tr><th>Architecture</th><td>x64</td><td>x64</td><td>ARM64 (M1)</td></tr>
+<tr><th>Public workflow CPU</th><td>4 vCPU</td><td>4 vCPU</td><td>3 vCPU</td></tr>
+<tr><th>Public workflow RAM</th><td>16 GB</td><td>16 GB</td><td>7 GB</td></tr>
+<tr><th>Private workflow CPU</th><td>2 vCPU</td><td>2 vCPU</td><td>3 vCPU</td></tr>
+<tr><th>Private workflow RAM</th><td>8 GB</td><td>8 GB</td><td>7 GB</td></tr>
+<tr><th>Nominal SSD</th><td>14 GB</td><td>14 GB</td><td>14 GB</td></tr>
+<tr><th>Provider</th><td>GitHub-hosted</td><td>GitHub-hosted</td><td>GitHub-hosted</td></tr>
+</tbody></table></div><p><small>Source: <a href="https://docs.github.com/en/actions/reference/runners/github-hosted-runners">GitHub-hosted runners reference</a>. Public/private refers to the repository hosting the workflow, not the sampled application repository.</small></p></details>
+<details open><summary>Software and execution configuration</summary><p><small>Configuration as reported for the study; exact job-level runtime and action versions should be checked against the archived workflows and execution logs.</small></p><div class="env-table"><table><thead><tr><th>Component</th><th>Configuration</th></tr></thead><tbody>
+<tr><th>Source revision</th><td>Frozen Git commit SHA</td></tr><tr><th>PHP runtime</th><td>Repository-specific selection (PHP 7.4 or 8.0–8.5)</td></tr><tr><th>PHP setup</th><td><code>shivammathur/setup-php@v2</code></td></tr><tr><th>Dependency manager</th><td>Composer v2</td></tr><tr><th>Test runner</th><td>PHPUnit / Pest, according to repository configuration</td></tr><tr><th>Checkout</th><td><code>actions/checkout@v4</code></td></tr><tr><th>Python setup</th><td><code>actions/setup-python@v5</code>; Python 3.11; PyYAML 6.0.2</td></tr><tr><th>Database</th><td>Repository-specific requirements and preflight checks</td></tr><tr><th>Job timeout</th><td>55 minutes</td></tr><tr><th>Matrix fail-fast</th><td>Disabled</td></tr>
+</tbody></table></div></details>
+<details><summary>Requested PHP extensions</summary><p><code>mbstring</code>, <code>curl</code>, <code>dom</code>, <code>fileinfo</code>, <code>intl</code>, <code>zip</code>, <code>gd</code>, <code>bcmath</code>, <code>pdo</code>, <code>pdo_mysql</code>, <code>pdo_sqlite</code>, <code>sqlite3</code>, <code>openssl</code>, <code>sodium</code>, <code>xml</code>.</p><p>A requested extension is not necessarily available or successfully enabled on every OS. Extension-related barriers are distinguished from application test failures.</p></details>
+<details open><summary>Experimental controls and limitations</summary><p>The intended controls are the same frozen source revision, the same selected PHP version per matched repository, and a standardized execution protocol. Dependency versions, extension availability, database services, and runner images may still differ.</p><div class="env-note"><strong>Interpretation boundary.</strong> The study compares OS-specific execution environments, not identical hardware with the operating system as the only manipulated variable. CPU architecture and resource allocations are potential confounding factors. Nominal runner specifications are not direct measurements of each job and do not establish an exact VM image digest. Consequently, aggregate cross-OS differences should not be attributed solely to the operating system.</div></details>
+</section>
+</section>
 
   <!-- EXPANDED: SAMPLING AND POPULATION -->
   <section class="section expanded-section" id="sample-profile">
